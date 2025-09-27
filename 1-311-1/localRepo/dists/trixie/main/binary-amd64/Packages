@@ -1,0 +1,2741 @@
+Package: adduser
+Architecture: all
+Version: 3.152
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Maintainer: Debian Adduser Developers <adduser@packages.debian.org>
+Installed-Size: 428
+Depends: passwd (>= 1:4.17.2-5)
+Suggests: liblocale-gettext-perl, perl, cron, quota
+Filename: pool/main/adduser_3.152_all.deb
+Size: 190932
+MD5sum: 3e2aa9bed1bdede835f08a225c5de673
+SHA1: 4381d3865d7422032b5acc9a59003ef39e59d09d
+SHA256: e50984d2e1ef6300e3fd51303839842189a077b10cb5cadff1923df10c61c493
+SHA512: a95aac8d22804a239675c3bfd86dd9321125aafe08ce898cfc9b41186d711156b27adc4854344ffc9cd52635d184c33295490346966843d36ac9a204e438bb41
+Description: add and remove users and groups
+ This package includes the 'adduser' and 'deluser' commands for creating
+ and removing users.
+ .
+  - 'adduser' creates new users and groups and adds existing users to
+    existing groups;
+  - 'deluser' removes users and groups and removes users from a given
+    group.
+ .
+ Adding users with 'adduser' is much easier than adding them manually.
+ 'Adduser' will choose UID and GID values that conform to Debian policy,
+ create a home directory, copy skeletal user configuration, and
+ automate setting initial values for the user's password, real name
+ and so on.
+ .
+ 'Deluser' can back up and remove users' home directories
+ and mail spool or all the files they own on the system.
+ .
+ A custom script can be executed after each of the commands.
+ .
+ 'Adduser' and 'Deluser' are intended to be used by the local
+ administrator in lieu of the tools from the 'useradd' suite, and
+ they provide support for easy use from Debian package maintainer
+ scripts, functioning as kind of a policy layer to make those scripts
+ easier and more stable to write and maintain.
+
+Package: anacron
+Architecture: amd64
+Version: 2.3-43
+Priority: optional
+Section: admin
+Maintainer: Lance Lin <lq27267@gmail.com>
+Installed-Size: 94
+Depends: libc6 (>= 2.34)
+Recommends: cron | cron-daemon
+Suggests: default-mta | mail-transport-agent, rsyslog | system-log-daemon, powermgmt-base
+Filename: pool/main/anacron_2.3-43_amd64.deb
+Size: 28004
+MD5sum: 151a0a7edbbdba1d9d62fc4ab5978be9
+SHA1: 79e2cef3420312cf17d9d3976868232b582ffcfe
+SHA256: 02851efac4ede65fc8c2d618787ee1cfce4735def50b9f86a6e62c69dbdb818d
+SHA512: 3bf41d0779fe98471e4e69456dbb8b4026662337d74cfabe94a509f6ca0cce852a280e733f3a81de07da658adaef36020df9f30e8f26787f0f16a396ca91fcbb
+Homepage: http://sourceforge.net/projects/anacron/
+Description: cron-like program that doesn't go by time
+ Anacron (like "anac(h)ronistic") is a periodic command scheduler.  It
+ executes commands at intervals specified in days.  Unlike cron, it
+ does not assume that the system is running continuously.  It can
+ therefore be used to control the execution of daily, weekly, monthly,
+ and yearly jobs (or anything with a period of n days), on systems that
+ don't run 24 hours a day.  When installed and configured properly,
+ Anacron will make sure that the commands are run at the specified
+ intervals as closely as machine uptime permits.
+ .
+ This package is pre-configured to execute the daily jobs of the
+ Debian system.  You should install this program if your system isn't
+ powered on 24 hours a day to make sure the maintenance jobs of other
+ Debian packages are executed each day.
+
+Package: base-passwd
+Architecture: amd64
+Version: 3.6.7
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Installed-Size: 272
+Depends: libc6 (>= 2.34), libdebconfclient0 (>= 0.145), libselinux1 (>= 3.1~)
+Recommends: debconf (>= 0.5) | debconf-2.0
+Replaces: base
+Filename: pool/main/base-passwd_3.6.7_amd64.deb
+Size: 53712
+MD5sum: f7e42367f9aa329b83c4aecd865c8bc4
+SHA1: a729442bb25a09aa9f3fa19d540b1abb3ce1c17a
+SHA256: cf31c6956ab5f65815d9d9ea1615c4f78ecd2893c31119658248a4756cee83e7
+SHA512: f891f281e0bb9b1cdb175127763507833422070c9563ebd0361fbacd55c6987078cd77824cab2772f70fa23add8d427f87f1c6864932a9f725f7a2ec7b4b6734
+Description: Debian base system master password and group files
+ These are the canonical master copies of the user database files
+ (/etc/passwd and /etc/group), containing the Debian-allocated user and
+ group IDs. The update-passwd tool is provided to keep the system databases
+ synchronized with these master files.
+
+Package: cdebconf
+Architecture: amd64
+Version: 0.280
+Priority: optional
+Section: utils
+Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Installed-Size: 538
+Provides: debconf-2.0
+Depends: libc6 (>= 2.38), libdebian-installer4 (>= 0.125), libnewt0.52 (>= 0.52.25), libreadline8t64 (>= 6.0), libselinux1 (>= 3.1~), libslang2 (>= 2.2.4), libtextwrap1 (>= 0.1), debconf
+Suggests: cdebconf-gtk
+Filename: pool/main/cdebconf_0.280_amd64.deb
+Size: 135560
+MD5sum: 3493bd1a8153e48510fecde140dcb595
+SHA1: 67ea6bc02756974bcfa365a83a67bb5698389703
+SHA256: e296ed2345e0f117f318b1d429b414558bcc89240225582193630711feeb7230
+SHA512: ae26adbc4f28df1cb4f41eb21acd065212ecd3dad081a193ec4a395a40aad4481184bc07669a8dac6777c60360b19dea3b29e94e7f4b8f7e8548a13cc12d06c9
+Description: Debian Configuration Management System (C-implementation)
+ Debconf is a configuration management system for Debian packages. It is
+ used by some packages to prompt you for information before they are
+ installed. This is a reimplementation of the original debconf version
+ in C.
+
+Package: clamav-base
+Architecture: all
+Version: 1.4.3+dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: clamav
+Maintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>
+Installed-Size: 154
+Depends: adduser, logrotate, ucf, debconf (>= 0.5) | debconf-2.0
+Recommends: clamav
+Filename: pool/main/clamav-base_1.4.3+dfsg-1_all.deb
+Size: 100044
+MD5sum: 483e8547762872fd04893b23c577a0cd
+SHA1: 592f7ed885beaa08675eb3f0288eb880e410bbc7
+SHA256: a679a34abdb455424867a8f9ab505af27adc4bf74265ba2c56ff727fa9718367
+SHA512: 99482d2f7c6ad81a3afcd37eef4e1a7e546cdb1b53a908a5ebe5a1513c1709bceb9eb8125636be0272504300458f946f634625b346ec3b4c66a2a3b4614e83ab
+Homepage: https://www.clamav.net/
+Description: anti-virus utility for Unix - base package
+ Clam AntiVirus is an anti-virus toolkit for Unix. The main purpose of
+ this software is the integration with mail servers (attachment
+ scanning). The package provides a flexible and scalable
+ multi-threaded daemon in the clamav-daemon package, a command-line
+ scanner in the clamav package, and a tool for automatic updating via
+ the Internet in the clamav-freshclam package. The programs are based
+ on libclamav, which can be used by other software.
+ .
+ This package mainly manages the clamav system account. It is not really
+ useful without the clamav or clamav-daemon package.
+
+Package: clamav-freshclam
+Architecture: amd64
+Version: 1.4.3+dfsg-1
+Priority: optional
+Section: utils
+Source: clamav
+Maintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>
+Installed-Size: 373
+Provides: clamav-data
+Depends: clamav-base (>= 1.4.3+dfsg-1), dpkg (>= 1.16.1), logrotate, procps (>= 1:3.3.2), ucf, debconf (>= 0.5) | debconf-2.0, libc6 (>= 2.34), libclamav12 (>= 1.4.3)
+Recommends: ca-certificates
+Suggests: apparmor, clamav-doc
+Conflicts: clamav-data, libclamav2, libclamav3
+Filename: pool/main/clamav-freshclam_1.4.3+dfsg-1_amd64.deb
+Size: 160528
+MD5sum: cc86ed30680fa7f884b891a60e69f964
+SHA1: f08b7c5e97f13f06319321d884c5a0344e96e833
+SHA256: 1693185fcfc3d87ccd72ee542b83c12162759cdd8b83492a0ea6946427205863
+SHA512: 32f0cf5493151034b3f82c15d75d4b5137759e9641b3b8b5ac1e11ab3893cca1cba6fd9fd1c3eccd644c0a2aaf984454c415f8fdf43657b1ffc36aa00777105d
+Homepage: https://www.clamav.net/
+Description: anti-virus utility for Unix - virus database update utility
+ Clam AntiVirus is an anti-virus toolkit for Unix. The main purpose of
+ this software is the integration with mail servers (attachment
+ scanning). The package provides a flexible and scalable
+ multi-threaded daemon in the clamav-daemon package, a command-line
+ scanner in the clamav package, and a tool for automatic updating via
+ the Internet in the clamav-freshclam package. The programs are based
+ on libclamav, which can be used by other software.
+ .
+ This package contains the freshclam program and scripts to automate virus
+ database updating. It relies on an Internet connection, but can be
+ run in a variety of ways to compensate for intermittent connections.
+
+Package: clamav
+Architecture: amd64
+Version: 1.4.3+dfsg-1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Maintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>
+Installed-Size: 32731
+Depends: clamav-freshclam (>= 1.4.3+dfsg) | clamav-data, libc6 (>= 2.39), libclamav12 (>= 1.4.3), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 4.2), libjson-c5 (>= 0.15), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.2.3.3)
+Recommends: clamav-base
+Suggests: libclamunrar, clamav-doc
+Filename: pool/main/clamav_1.4.3+dfsg-1_amd64.deb
+Size: 6940524
+MD5sum: e52fd45494f30c47426090d64d5573e9
+SHA1: 954d94cc158626d4df0f880f842665c3654c28bb
+SHA256: b547efa63e2fe99a98ee07dcbd51e99345230836704a3c9ae6d38061e1f16fd9
+SHA512: fab8c36e250d0c3e9935da4ad7bdafc1cad78a97ebfc4b88de7ecd59547622ad8126fed29354fd175647c2765e01ff9eb6513116b121e6e0d6c1cba2a6067501
+Homepage: https://www.clamav.net/
+Description: anti-virus utility for Unix - command-line interface
+ Clam AntiVirus is an anti-virus toolkit for Unix. The main purpose of
+ this software is the integration with mail servers (attachment
+ scanning). The package provides a flexible and scalable
+ multi-threaded daemon in the clamav-daemon package, a command-line
+ scanner in the clamav package, and a tool for automatic updating via
+ the Internet in the clamav-freshclam package. The programs are based
+ on libclamav, which can be used by other software.
+ .
+ This package contains the command line interface. Features:
+  - built-in support for various archive formats, including Zip, Tar,
+    Gzip, Bzip2, OLE2, Cabinet, CHM, BinHex, SIS and others;
+  - built-in support for almost all mail file formats;
+  - built-in support for ELF executables and Portable Executable files
+    compressed with UPX, FSG, Petite, NsPack, wwpack32, MEW, Upack and
+    obfuscated with SUE, Y0da Cryptor and others;
+  - built-in support for popular document formats including Microsoft
+    Office and Mac Office files, HTML, RTF and PDF.
+ .
+ For scanning to work, a virus database is needed. There are two options
+ for getting it:
+  - clamav-freshclam: updates the database from Internet. This is
+    recommended with Internet access.
+  - clamav-data: for users without Internet access. The package is
+    not updated once installed. The clamav-getfiles package allows
+    creating custom packages from an Internet-connected computer.
+
+Package: cron-daemon-common
+Architecture: all
+Version: 3.0pl1-197
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Source: cron
+Maintainer: Georges Khaznadar <georgesk@debian.org>
+Installed-Size: 56
+Depends: systemd | systemd-standalone-sysusers | systemd-sysusers, adduser
+Conflicts: bcron (<< 0.11-9.1), cron (<< 3.0pl1-140), cronie (<< 1.6.1-5), systemd-cron (<< 1.15.18-1.1)
+Breaks: systemd-cron (<< 1.15.19-5~)
+Replaces: bcron (<< 0.11-9.1), cron (<< 3.0pl1-140), cronie (<< 1.6.1-5), systemd-cron (<< 1.15.18-1.1)
+Filename: pool/main/cron-daemon-common_3.0pl1-197_all.deb
+Size: 17792
+MD5sum: 6f461cf5807db6dc0663fa7e1dbcc557
+SHA1: 9b7ed2e086ac4f26efda152fb7a0e0ef7ff44bd1
+SHA256: 47f7f603a425ad97c1093ff9512328da0b8bfa1ab29c2cddc13f06eab45ed9a6
+SHA512: 32897ab3e21b154e3e11d141622f3b2eaa8f3daa4408be30a0816f48bca95eedc3bb14d49ad849ab28fc50d129565a374a031bb5ab186724b3d8b235482e4882
+Homepage: https://ftp.isc.org/isc/cron/
+Description: process scheduling daemon's configuration files
+ The cron daemon is a background process that runs particular programs at
+ particular times (for example, every minute, day, week, or month), as
+ specified in a crontab. By default, users may also create crontabs of
+ their own so that processes are run on their behalf.
+ .
+ This package provides configuration files which must be there to
+ define scheduled process sets.
+
+Package: cron
+Architecture: amd64
+Version: 3.0pl1-197
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Maintainer: Georges Khaznadar <georgesk@debian.org>
+Installed-Size: 249
+Provides: cron-daemon
+Pre-Depends: init-system-helpers (>= 1.54~), cron-daemon-common
+Depends: libc6 (>= 2.34), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), sensible-utils, libpam-runtime
+Recommends: default-mta | mail-transport-agent
+Suggests: anacron, logrotate, checksecurity, supercat, bat
+Conflicts: bcron, cronie, systemd-cron
+Replaces: bcron, cronie, systemd-cron
+Filename: pool/main/cron_3.0pl1-197_amd64.deb
+Size: 87416
+MD5sum: ca8ca3eaa6d8fad8566c70034a2e5109
+SHA1: f7ea1548691003f8fff1051cd096ffc8ac4baa33
+SHA256: 32d7fc3e00dc504401c61682ac31c4a60068721b4e267e8439a04754af914c5b
+SHA512: aee272f278a9b9acdff3f4dff42631737a0c5103c7b0cb678cf272e26ba19c16d71b18b59bda1941a46ae7bafaf56177741a4fa24e36e51c2420c80075ef2c3f
+Homepage: https://ftp.isc.org/isc/cron/
+Description: process scheduling daemon
+ The cron daemon is a background process that runs particular programs at
+ particular times (for example, every minute, day, week, or month), as
+ specified in a crontab. By default, users may also create crontabs of
+ their own so that processes are run on their behalf.
+ .
+ Output from the commands is usually mailed to the system administrator
+ (or to the user in question); you should probably install a mail system
+ as well so that you can receive these messages.
+ .
+ This cron package does not provide any system maintenance tasks. Basic
+ periodic maintenance tasks are provided by other packages, such
+ as checksecurity.
+
+Package: debconf
+Architecture: all
+Version: 1.5.91
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Maintainer: Debconf Developers <debconf-devel@lists.alioth.debian.org>
+Installed-Size: 497
+Provides: debconf-2.0
+Recommends: apt (>= 2.9.11~) | apt-utils, debconf-i18n
+Suggests: debconf-doc, debconf-kde-helper, debconf-utils, libgtk3-perl, libnet-ldap-perl, libterm-readline-gnu-perl, perl, whiptail | dialog
+Conflicts: debconf-tiny, whiptail-utf8 (<= 0.50.17-13)
+Replaces: debconf-tiny
+Filename: pool/main/debconf_1.5.91_all.deb
+Size: 121088
+MD5sum: 19f464db8fc065dfbca92198ee28f058
+SHA1: d1922ab37a3b1d767c0176cd192b3540359ee444
+SHA256: 1ddc7e6c5925f748eefb7ca811d98e049f18c158bb21fbc7e122262ce6011e49
+SHA512: 9d24db8201c080e48fa45e4008305a8f7a97e1d65be5dcfd9680ee9306237ad0b62dfe663918235771116c239655b774b434cf2f0b677d0af7d36fd521454d3d
+Description: Debian configuration management system
+ Debconf is a configuration management system for debian packages. Packages
+ use Debconf to ask questions when they are installed.
+
+Package: dpkg
+Architecture: amd64
+Version: 1.22.21
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Maintainer: Dpkg Developers <debian-dpkg@lists.debian.org>
+Installed-Size: 6587
+Pre-Depends: libbz2-1.0, libc6 (>= 2.38), liblzma5 (>= 5.4.0), libmd0 (>= 0.0.0), libselinux1 (>= 3.1~), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Depends: tar (>= 1.28-1)
+Suggests: apt, debsig-verify
+Breaks: libapt-pkg5.0 (<< 1.7~b), lsb-base (<< 10.2019031300)
+Filename: pool/main/dpkg_1.22.21_amd64.deb
+Size: 1537532
+MD5sum: 917460af8bd3d5a5c592cf002e34259d
+SHA1: 22392fb19e414969754dccafd7d52a39169d2248
+SHA256: 9e32659cee54af2b972491ea63e2eff5b56700c4ddcb1f11163c5e772d6f380e
+SHA512: 16bd411dc0dadc38f2b17aa64a8251e0a567228fb2e7f8ac2c7145d678bbef5cedfa4e36f70fa4c691866b9588b2047267137f5b772d41fbd0e2e5b8e5adce17
+Homepage: https://wiki.debian.org/Teams/Dpkg
+Description: Debian package management system
+ This package provides the low-level infrastructure for handling the
+ installation and removal of Debian software packages.
+ .
+ For Debian package development tools, install dpkg-dev.
+
+Package: gcc-14-base
+Architecture: amd64
+Version: 14.2.0-19
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gcc-14
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 112
+Breaks: gnat (<< 7)
+Filename: pool/main/gcc-14-base_14.2.0-19_amd64.deb
+Size: 49432
+MD5sum: 8c82dcf89447f04e600379a1a1871f3b
+SHA1: 20e45f847eb9c2433ff936af7d3e425abb6c6390
+SHA256: 5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6
+SHA512: 372defee254080b998da134bfe02ca1b8122ac28247776f7d2f3c36f1c18b2739232b6363c74d17217558e5c4326887ac2270fd642240a14eb391fd67ec532fe
+Homepage: http://gcc.gnu.org/
+Description: GCC, the GNU Compiler Collection (base package)
+ This package contains files common to all languages and libraries
+ contained in the GNU Compiler Collection (GCC).
+
+Package: init-system-helpers
+Architecture: all
+Version: 1.69~deb13u1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: admin
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 133
+Filename: pool/main/init-system-helpers_1.69~deb13u1_all.deb
+Size: 39360
+MD5sum: 48f451739effa45774b7b78d51671fdb
+SHA1: 01f445c5ba4bc769417f8ee0797d8a8259054fb3
+SHA256: addf78073e1cbc5a5508937e11d2571055e29835e00ee8fab52a66775649378f
+SHA512: c1f35ca8662b742ccdae6f0b483d539ddb635e7296f4e59c5e0679a4040cda04fc628205f27ec2fb8f875ce18b27deccac711e9fc83912e24f9d66b715bc75a2
+Description: helper tools for all init systems
+ This package contains helper tools that are necessary for switching between
+ the various init systems that Debian contains (e. g. sysvinit or
+ systemd). An example is deb-systemd-helper, a script that enables systemd unit
+ files without depending on a running systemd.
+ .
+ It also includes the "service", "invoke-rc.d", and "update-rc.d" scripts which
+ provide an abstraction for enabling, disabling, starting, and stopping
+ services for all supported Debian init systems as specified by the policy.
+ .
+ While this package is maintained by pkg-systemd-maintainers, it is NOT
+ specific to systemd at all. Maintainers of other init systems are welcome to
+ include their helpers in this package.
+
+Package: libacl1
+Architecture: amd64
+Version: 2.3.2-2+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: acl (2.3.2-2)
+Maintainer: Guillem Jover <guillem@debian.org>
+Installed-Size: 74
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libacl1_2.3.2-2+b1_amd64.deb
+Size: 32860
+MD5sum: e9a3f4f9c1e4b225066d5102567f2fe6
+SHA1: 53f2b0612c8ed8a60970f9a206ae65eb84681f6e
+SHA256: 08074f01e384bc07c0c2d79a58cf4a6523f71cf75d1808101c79617656c9a39d
+SHA512: 4a747908e80442e32af00e34662666b829e171cb6c2c7c0ad98d449a03a4d647e41ab3883711a54859e4e6297e85985fb18e2f28038c7b3cb6d095acc4618deb
+Homepage: https://savannah.nongnu.org/projects/acl/
+Description: access control list - shared library
+ This package contains the shared library containing the POSIX 1003.1e
+ draft standard 17 functions for manipulating access control lists.
+
+Package: libapparmor1
+Architecture: amd64
+Version: 4.1.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: apparmor
+Maintainer: Debian AppArmor Team <pkg-apparmor-team@lists.alioth.debian.org>
+Installed-Size: 115
+Depends: libc6 (>= 2.38)
+Breaks: libapparmor-perl (<< 3.0.3-3)
+Replaces: libapparmor-perl (<< 3.0.3-3)
+Filename: pool/main/libapparmor1_4.1.0-1_amd64.deb
+Size: 43688
+MD5sum: 46a61489f86360de91fe23bb4c0be4df
+SHA1: 1b97eac07c01f27647376cf8adbce30a0879b7da
+SHA256: 4158976c77038b93021967f425b4cc505df18c4f5e3f444732399e7ed4af4419
+SHA512: ab97751e3691a8f03337cc12007bc8273eb3211e8033650a8596f3be211dece0fdf05cce7b29e156db616816c5e85483c2b6980cc64f5fa10255e5fe30138442
+Homepage: https://apparmor.net/
+Description: changehat AppArmor library
+ libapparmor1 provides a shared library one can compile programs
+ against in order to use various AppArmor functionality,
+ such as transitioning to a different AppArmor profile or hat.
+
+Package: libattr1
+Architecture: amd64
+Version: 1:2.5.2-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: attr
+Maintainer: Guillem Jover <guillem@debian.org>
+Installed-Size: 60
+Depends: libc6 (>= 2.4)
+Filename: pool/main/libattr1_1%3a2.5.2-3_amd64.deb
+Size: 22876
+MD5sum: 2c3100a9dc9aae8ec609dcbfd62e5ace
+SHA1: d1dffc98c6790ab73e95de59821202732374e4b6
+SHA256: 606b5ee12ea2786be607a17f40c1fb5e65c76ceaff66665bdf8f8c6c1b71d1fb
+SHA512: 93e29587b995ca6918623aec7282b619d207ae5302befecc22f9ec6d04e361d2c083f4ebd5fca32c78530d315488254551c1bba32c37a2ae354856bc610dc20c
+Homepage: https://savannah.nongnu.org/projects/attr/
+Description: extended attribute handling - shared library
+ Contains the runtime environment required by programs that make use
+ of extended attributes.
+
+Package: libaudit-common
+Architecture: all
+Version: 1:4.0.2-2
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: audit
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Installed-Size: 25
+Filename: pool/main/libaudit-common_1%3a4.0.2-2_all.deb
+Size: 12692
+MD5sum: db8824e85e136daba1f3c864224fa159
+SHA1: d4657962ca3a903c5f26f0d7f2b1a46b5d7ec6c0
+SHA256: b6edcd7aa36a2a5a1abd2c52966d69a99eebdb69c8f5cb33cbf415b0875775e3
+SHA512: ffe89c5735fd00be50614c9614bebdc33dad9e68d0d6b8566211c3248105269e86db2c99df9aae12f83740e1872db2f87470baf165e7f1d23178332bfe08a59e
+Homepage: https://people.redhat.com/sgrubb/audit/
+Description: Dynamic library for security auditing - common files
+ The audit-libs package contains the dynamic libraries needed for
+ applications to use the audit framework. It is used to monitor systems for
+ security related events.
+ .
+ This package contains the libaudit.conf configuration file and the associated
+ manpage.
+
+Package: libaudit1
+Architecture: amd64
+Version: 1:4.0.2-2+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: audit (1:4.0.2-2)
+Maintainer: Laurent Bigonville <bigon@debian.org>
+Installed-Size: 179
+Depends: libaudit-common (>= 1:4.0.2-2), libc6 (>= 2.38), libcap-ng0 (>= 0.7.9)
+Filename: pool/main/libaudit1_1%3a4.0.2-2+b2_amd64.deb
+Size: 55080
+MD5sum: bd58445b6e91a8a892a5042f08b6d697
+SHA1: e1817234df69c35e66a256e911ba0a81eebdb111
+SHA256: e5c200c6f9db0d0e5766c5cad66a686f46c7649868435fba966cdb0be59b42f2
+SHA512: dafdba82e8b06420911d93373cfa1fc17d3e4e0032395db63d82f36f5784928f57ba119317128c7d5dab0a170ab1986aec6f562a09857f209057eb0fc7f68e9c
+Homepage: https://people.redhat.com/sgrubb/audit/
+Description: Dynamic library for security auditing
+ The audit-libs package contains the dynamic libraries needed for
+ applications to use the audit framework. It is used to monitor systems for
+ security related events.
+
+Package: libblkid1
+Architecture: amd64
+Version: 2.41-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: util-linux
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Installed-Size: 449
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libblkid1_2.41-5_amd64.deb
+Size: 171276
+MD5sum: 6a0e6883dbc760764b821f3535eace8b
+SHA1: 8413cb58799327072dd69a418e41fc05009cfd03
+SHA256: bed93f11942524e5338074c46cce376197740635bf0745ccb7d259e0f6ce7117
+SHA512: 167d769278cb7722e972e6668bdfa9cd2e21ee45f6b34ac008c5027554caeaa3845cd56a0b249b24ebf03db49b154ddd779e8034f2c2dd1395938e5d4948eb97
+Homepage: https://github.com/util-linux/util-linux
+Description: block device ID library
+ The blkid library allows system programs such as fsck and mount to
+ quickly and easily find block devices by filesystem UUID or label.
+ This allows system administrators to avoid specifying filesystems by
+ hard-coded device names and use a logical naming system instead.
+
+Package: libbrotli1
+Architecture: amd64
+Version: 1.1.0-2+b7
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: brotli (1.1.0-2)
+Maintainer: Tomasz Buchert <tomasz@debian.org>
+Installed-Size: 870
+Depends: libc6 (>= 2.29)
+Filename: pool/main/libbrotli1_1.1.0-2+b7_amd64.deb
+Size: 306624
+MD5sum: e268acc326140ae9f1731f335335fc8d
+SHA1: e5e9327d88edff7e03a5d9f9ab0c46c1d8c06536
+SHA256: 0fb79f88db210afbd69282ab9649e525f393ec6950ca34da1a6b359250b8d7db
+SHA512: 946c246c0951c046ea423d4ee514437236140e805c3013215a4411effa66236c17baddf23b55426e91b7731cd32e01f39875ca65fbb18472a8470e21c4a6641f
+Homepage: https://github.com/google/brotli
+Description: library implementing brotli encoder and decoder (shared libraries)
+ Brotli is a generic-purpose lossless compression algorithm
+ that compresses data using a combination of a modern variant
+ of the LZ77 algorithm, Huffman coding and 2nd order context modeling,
+ with a compression ratio comparable to the best currently available
+ general-purpose compression methods. It is similar in speed with
+ deflate but offers more dense compression.
+ .
+ This package installs shared libraries.
+
+Package: libbsd0
+Architecture: amd64
+Version: 0.12.2-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libbsd
+Maintainer: Guillem Jover <guillem@debian.org>
+Installed-Size: 214
+Depends: libc6 (>= 2.38), libmd0 (>= 1.0.3-2)
+Filename: pool/main/libbsd0_0.12.2-2_amd64.deb
+Size: 130968
+MD5sum: e3b9d9c161b809d77b9a08134304a58a
+SHA1: e4894bcb1b3c28477aa780a66131998370c83aa3
+SHA256: e5a85986fa6bec3307ab1bc860736b478b331882bc45e17675a7bdf88eecb43a
+SHA512: a3b18b41de17bebf65f541b50bb4e91ffad620b3965cb65b4f91649e356c21e0769cc6082d13d2ae2fb2618fb48a7f2fae1bf40390397a34726b19b3126a4d6c
+Homepage: https://libbsd.freedesktop.org/
+Description: utility functions from BSD systems - shared library
+ This library provides some C functions such as strlcpy() that are commonly
+ available on BSD systems but not on others like GNU systems.
+ .
+ For a detailed list of the provided functions, please see the libbsd-dev
+ package description.
+
+Package: libbz2-1.0
+Architecture: amd64
+Version: 1.0.8-6
+Multi-Arch: same
+Priority: important
+Section: libs
+Source: bzip2
+Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Installed-Size: 96
+Depends: libc6 (>= 2.4)
+Filename: pool/main/libbz2-1.0_1.0.8-6_amd64.deb
+Size: 37912
+MD5sum: 9b894973cee72ed70062492ef177bb5e
+SHA1: d7cc66c713ee3a13713f3dffaec4e2b9fa43ffe2
+SHA256: cba4cda04244b5e481bb15524bc3c983a7d1b6f330013b9b381706a2fcb65310
+SHA512: 5765ec82be20460494f991ab3f3ea676199905b4165f9f00b62b7d8d5a37cf4a800a43582601f32f31e59d8e1c10842d8d906ca1825a3492b09da6f927982e52
+Homepage: https://sourceware.org/bzip2/
+Description: high-quality block-sorting file compressor library - runtime
+ This package contains libbzip2 which is used by the bzip2 compressor.
+ .
+ bzip2 is a freely available, patent free, data compressor.
+ .
+ bzip2 compresses files using the Burrows-Wheeler block-sorting text
+ compression algorithm, and Huffman coding.  Compression is generally
+ considerably better than that achieved by more conventional
+ LZ77/LZ78-based compressors, and approaches the performance of the PPM
+ family of statistical compressors.
+ .
+ The archive file format of bzip2 (.bz2) is incompatible with that of its
+ predecessor, bzip (.bz).
+
+Package: libc6
+Architecture: amd64
+Version: 2.41-12
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: glibc
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Installed-Size: 13232
+Depends: libgcc-s1
+Recommends: libidn2-0 (>= 2.0.5~)
+Suggests: glibc-doc, debconf | debconf-2.0, libc-l10n, locales, libnss-nis, libnss-nisplus
+Breaks: base-files (<< 13.3~), chrony (<< 4.2-3~), dhcpcd (<< 1:10.1.0-7~), fakechroot (<< 2.19-3.5), firefox (<< 91~), firefox-esr (<< 91~), gnumach-image-1.8-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-486-dbg (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486-dbg (<< 2:1.8+git20210923~), hurd (<< 1:0.9.git20220301-2), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.41), locales-all (<< 2.41), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.41), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-iptables (<< 1.0.0-2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), tinydns (<< 1:1.05-14), uwsgi-plugin-pypy3 (<< 0.0.2+b1), valgrind (<< 1:3.19.0-1~)
+Replaces: libc6-amd64
+Filename: pool/main/libc6_2.41-12_amd64.deb
+Size: 2845840
+MD5sum: 2d994a5bcdf85edfae48262e971f26e9
+SHA1: 1fbb6ff47def330c57469ca5778b4809d0421684
+SHA256: 6cff801097cd0eb2126b60e533f37afdc78456efacdf2bfae62877f00c795d0b
+SHA512: 7b3be0e882780d8223092aa9ffbb5cad1a99c9af4c3c93e52ac87fc87f48efb5aff9381674397b43dbcfe6a3107715dcfe8f28432d5bccc658634aa65a91002a
+Homepage: https://www.gnu.org/software/libc/libc.html
+Description: GNU C Library: Shared libraries
+ Contains the standard libraries that are used by nearly all programs on
+ the system. This package includes shared versions of the standard C library
+ and the standard math library, as well as many others.
+
+Package: libcap-ng0
+Architecture: amd64
+Version: 0.8.5-4+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcap-ng (0.8.5-4)
+Maintainer: Håvard F. Aasen <havard.f.aasen@pfft.no>
+Installed-Size: 66
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libcap-ng0_0.8.5-4+b1_amd64.deb
+Size: 17584
+MD5sum: e04dd4fde0a940901b89f48ce9a85056
+SHA1: fb0d8bea0ba6659624410e3671e934ab564e283e
+SHA256: 20a9e4b0619a3eb2566338223bed135dde5a601eaa2f8fdd5f20b94506addcac
+SHA512: 5c90477f653e926033b758a5b385a2e20da338d9a0b5e83a5b06394614f8a95cfa60d9ff017f5af9ff68bfb9ecfd4b21036c8c99e4023ddc73049257bb6988c9
+Homepage: https://people.redhat.com/sgrubb/libcap-ng
+Description: alternate POSIX capabilities library
+ This library implements the user-space interfaces to the POSIX
+ 1003.1e capabilities available in Linux kernels.  These capabilities are
+ a partitioning of the all powerful root privilege into a set of distinct
+ privileges.
+ .
+ The libcap-ng library is intended to make programming with POSIX
+ capabilities much easier than the traditional libcap library.
+ .
+ This package contains dynamic libraries for libcap-ng.
+
+Package: libcap2
+Architecture: amd64
+Version: 1:2.75-10+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcap2 (1:2.75-10)
+Maintainer: Christian Kastner <ckk@debian.org>
+Installed-Size: 92
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libcap2_1%3a2.75-10+b1_amd64.deb
+Size: 28752
+MD5sum: c3758f8fe5a736aa98b52ce43926d237
+SHA1: 31126f2dd219a49e107fc459e728eaef7cffcccb
+SHA256: 8f0d75f79b6e6a8da7d3755d5cbee2ff30892de411e37ac03e6dee99b8207ce2
+SHA512: 0f2ef4c4633ff505d2e30e24c3d3bbc435a5794e46b9d964d93e391be0659292d4503bf5d09c46c6dea155c4101571b6a2b22d89b81b36da84181995be1585b0
+Homepage: https://sites.google.com/site/fullycapable/
+Description: POSIX 1003.1e capabilities (library)
+ Libcap implements the user-space interfaces to the POSIX 1003.1e capabilities
+ available in Linux kernels. These capabilities are a partitioning of the all
+ powerful root privilege into a set of distinct privileges.
+ .
+ This package contains the shared library.
+
+Package: libclamav12
+Architecture: amd64
+Version: 1.4.3+dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: clamav
+Maintainer: ClamAV Team <pkg-clamav-devel@lists.alioth.debian.org>
+Installed-Size: 34334
+Depends: libbz2-1.0, libc6 (>= 2.39), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 4.2), libjson-c5 (>= 0.15), libmspack0t64 (>= 0.4), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.4.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.2.3.4)
+Suggests: libclamunrar, libclamunrar11
+Breaks: libclamav12t64 (<< 1.4.3+dfsg-1)
+Replaces: libclamav12t64
+Filename: pool/main/libclamav12_1.4.3+dfsg-1_amd64.deb
+Size: 7795952
+MD5sum: 38af01fdea7c09a8d0233873ff6f0518
+SHA1: 32ab5df90432a1872f7b946c964ecf45a4d9ffd4
+SHA256: 1f5ef9b53f377e64b75810aec724d6257832ee22dc7508f86f31f7ea96c84efe
+SHA512: b3bc96afc9ae610e08460196295c23a527a9399b7e9324a211f254bb841718e03aa9f54d5ccb5edfaff96eb11812bb222168f8dc16599488e1c72e8d0c0dc750
+Homepage: https://www.clamav.net/
+Description: anti-virus utility for Unix - library
+ Clam AntiVirus is an anti-virus toolkit for Unix. The main purpose of
+ this software is the integration with mail servers (attachment
+ scanning). The package provides a flexible and scalable
+ multi-threaded daemon in the clamav-daemon package, a command-line
+ scanner in the clamav package, and a tool for automatic updating via
+ the Internet in the clamav-freshclam package. The programs are based
+ on libclamav, which can be used by other software.
+ .
+ For programs written using the libclamav library. Libclamav may be used to add
+ virus protection into software. The library is thread-safe, and automatically
+ recognizes and scans archives. Scanning is very fast and most of the time
+ not noticeable.
+
+Package: libcom-err2
+Architecture: amd64
+Version: 1.47.2-3+b3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: e2fsprogs (1.47.2-3)
+Maintainer: Theodore Y. Ts'o <tytso@mit.edu>
+Installed-Size: 64
+Provides: libcom-err2t64 (= 1.47.2-3+b3), libcomerr2 (= 1.47.2-3+b3)
+Depends: libc6 (>= 2.38)
+Breaks: libcom-err2t64 (<< 1.47.0-2.4~exp1~), libcomerr2 (<< 1.43.9-1~)
+Replaces: libcom-err2t64, libcomerr2 (<< 1.43.9-1~)
+Filename: pool/main/libcom-err2_1.47.2-3+b3_amd64.deb
+Size: 25032
+MD5sum: 5f7c0a6384af6cf5254f195cc405a44b
+SHA1: 0ed62e38cece17c2511689892848afa2c474fc77
+SHA256: af85375ccd048b2de77bf20ae22ea86ee87a21f4e413ee54db7bce6540490a77
+SHA512: 49ad7c05cf5ecf71147f2ebc38d0f38b3f254f4e5ed073be1140399143875d6fd0d5e8302cf4044d9aa561da1d89d44bc3010b7790076ecbf80ea7139c50bf6b
+Homepage: http://e2fsprogs.sourceforge.net
+Description: common error description library
+ libcomerr is an attempt to present a common error-handling mechanism to
+ manipulate the most common form of error code in a fashion that does not
+ have the problems identified with mechanisms commonly in use.
+
+Package: libcrypt1
+Architecture: amd64
+Version: 1:4.4.38-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libxcrypt
+Maintainer: Marco d'Itri <md@linux.it>
+Installed-Size: 234
+Depends: libc6 (>= 2.38)
+Conflicts: libpam0g (<< 1.4.0-10)
+Replaces: libc6 (<< 2.29-4)
+Filename: pool/main/libcrypt1_1%3a4.4.38-1_amd64.deb
+Size: 90072
+MD5sum: 37526873776d5dc3c39768419fe62192
+SHA1: 3680d84faa85fa090a565693365712680b9e5be6
+SHA256: 0ebc144d662e3197982d1bf3a7b8b35ca845e54c68811de0328b1f0d7c67585c
+SHA512: a677a97a7e5079f0ffc6c82af1905999f6806bcef00301d803a5418f75f717fd823c6f86738ccce8355972ade3bf300d8c85c6bd10b8c46081f2f08ecf544fa1
+Description: libcrypt shared library
+ libxcrypt is a modern library for one-way hashing of passwords.
+ It supports DES, MD5, NTHASH, SUNMD5, SHA-2-256, SHA-2-512, and
+ bcrypt-based password hashes
+ It provides the traditional Unix 'crypt' and 'crypt_r' interfaces,
+ as well as a set of extended interfaces like 'crypt_gensalt'.
+
+Package: libcurl4t64
+Architecture: amd64
+Version: 8.14.1-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: curl
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 1012
+Provides: libcurl4 (= 8.14.1-2)
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libldap2 (>= 2.6.2), libnghttp2-14 (>= 1.50.0), libnghttp3-9 (>= 0.15.0), libpsl5t64 (>= 0.16.0), librtmp1 (>= 2.3), libssh2-1t64 (>= 1.11.1), libssl3t64 (>= 3.3.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)
+Recommends: ca-certificates
+Conflicts: libcurl3
+Breaks: libcurl4 (<< 8.14.1-2)
+Replaces: libcurl3, libcurl4
+Filename: pool/main/libcurl4t64_8.14.1-2_amd64.deb
+Size: 390604
+MD5sum: 1882f739c63baf5c98963a99ae592406
+SHA1: 1c0affe038a5d3cac6442f27f1f7db925b545c3b
+SHA256: 0f06f4ed697c62b51f363a7bc57a8d88f6805d94b39e7084d7206641533ed2ea
+SHA512: 3870296e9083b1a237428cbd0df8d8deaf6f4c729b086bbb1fbc52fdc99631b59de98e73a0ddb06af490fe2da2a03cbc087583b70551a30aa0ccdcbbf999e1dc
+Homepage: https://curl.se/
+Description: easy-to-use client-side URL transfer library (OpenSSL flavour)
+ libcurl is an easy-to-use client-side URL transfer library, supporting DICT,
+ FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S,
+ RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.
+ .
+ libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP
+ form based upload, proxies, cookies, user+password authentication (Basic,
+ Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling
+ and more!
+ .
+ libcurl is free, thread-safe, IPv6 compatible, feature rich, well supported,
+ fast, thoroughly documented and is already used by many known, big and
+ successful companies and numerous applications.
+ .
+ SSL support is provided by OpenSSL.
+
+Package: libdb5.3t64
+Architecture: amd64
+Version: 5.3.28+dfsg2-9
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: db5.3
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Installed-Size: 1854
+Provides: libdb5.3 (= 5.3.28+dfsg2-9)
+Depends: libc6 (>= 2.38)
+Breaks: libdb5.3 (<< 5.3.28+dfsg2-9)
+Replaces: libdb5.3
+Filename: pool/main/libdb5.3t64_5.3.28+dfsg2-9_amd64.deb
+Size: 703676
+MD5sum: e1e13d06a827146d302556533c22d9af
+SHA1: a596798c43b00a507bd26b2f5ef5af509c41cf93
+SHA256: 18d02510ee78b67e4504ba050176797a200ff24214a7cd318082ab60ad7bf3fc
+SHA512: 86b9e0da75a7f3cd20f74b12a12a566146ad87d10c1a1a4df85f939777cb36cf557f649efb45aaaa662c76b821ff33651e32bca3bbed4c633b76d8f70408c28f
+Homepage: http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/overview/index.html
+Description: Berkeley v5.3 Database Libraries [runtime]
+ This is the runtime package for programs that use the v5.3 Berkeley
+ database library.
+
+Package: libdebconfclient0
+Architecture: amd64
+Version: 0.280
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: cdebconf
+Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Installed-Size: 38
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libdebconfclient0_0.280_amd64.deb
+Size: 10632
+MD5sum: 0eec698fd18895d578b63d64216aeb3e
+SHA1: 219dec5cd95ea5be91161ab1d30dc3f19efb6e01
+SHA256: 25acadc8b394bc86d05df16e70975e523f8f839a7d8d6d5e22c1cafdcef741aa
+SHA512: edd7c34017817a081817a9ef08399ff1da21602b565ed9bc957d6def20eafe8b0406082cc18d78cb94909e96385d11a478c8b97fd5cacce27b9bfc412963df17
+Description: Debian Configuration Management System (C-implementation library)
+ Debconf is a configuration management system for Debian packages. It is
+ used by some packages to prompt you for information before they are
+ installed. cdebconf is a reimplementation of the original debconf in C.
+ .
+ This library allows C programs to interface with cdebconf.
+
+Package: libdebian-installer4
+Architecture: amd64
+Version: 0.125
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libdebian-installer
+Maintainer: Debian Install System Team <debian-boot@lists.debian.org>
+Installed-Size: 77
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libdebian-installer4_0.125_amd64.deb
+Size: 24032
+MD5sum: e2f72f05aef6804ca51dd3f9a5ff002e
+SHA1: 8ed0f5ad55b41d4426eca67c29ec47657169c2c2
+SHA256: 09f0328604971f4aef19048ebb1935c91cdee93662190d7cbdbd2d0dac653189
+SHA512: 19d9cfd9aa74342e87e6da9629aa2507348b5c87fa5bee4cb76c18654912a5a48b20928990d112cfe203f0555d44186138bc2fcea989795f3efaefdb3dda53ca
+Description: Library of common debian-installer functions
+ This library is used by debian-installer to perform common functions
+ such as logging messages and executing commands. If you aren't
+ working on debian-installer or building your own install system based
+ on debian-installer, then you probably don't need this library.
+
+Package: libffi8
+Architecture: amd64
+Version: 3.4.8-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libffi
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 72
+Provides: libffi8ubuntu1 (= 3.4.8-2)
+Depends: libc6 (>= 2.34)
+Breaks: libffi8ubuntu1 (<< 3.4.2-1)
+Replaces: libffi8ubuntu1 (<< 3.4.2-1)
+Filename: pool/main/libffi8_3.4.8-2_amd64.deb
+Size: 24144
+MD5sum: acf30e8b2efe35ce199554f6493f3791
+SHA1: 4d9e9db02daf74178b6aa6d99b3cc64cc4308a74
+SHA256: 0ebdc340de33333639c3c63874cd4b15ac2e83dfa1ef3053b7eefaf4919f4f68
+SHA512: 3ec19b9a5820b01fc7ba14dec7c347a2725990538997b57dd6a397852ac5373c9f2a434b841403fe24afdffc6c5d0eb13def6aa1da049a1745f7e2c824464bbf
+Homepage: https://sourceware.org/libffi/
+Description: Foreign Function Interface library runtime
+ A foreign function interface is the popular name for the interface that
+ allows code written in one language to call code written in another
+ language.
+
+Package: libgcc-s1
+Architecture: amd64
+Version: 14.2.0-19
+Multi-Arch: same
+Priority: optional
+Protected: yes
+Important: yes
+Section: libs
+Source: gcc-14
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 197
+Provides: libgcc1 (= 1:14.2.0-19)
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.35)
+Replaces: libgcc1 (<< 1:10)
+Filename: pool/main/libgcc-s1_14.2.0-19_amd64.deb
+Size: 72772
+MD5sum: 6064bfcea6a7553d15ef00ca9d3e8df3
+SHA1: bdc0b54ff7f971ecd56ae54aea604d2ab0e47aaf
+SHA256: 3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150
+SHA512: a772ead03f938d76c09b3efba8c77652262be015cf44a8cb881183769c5ab19138afb95125d4b9563ec682d15163df1d3d9317563cd7ac3633178f5ae81185e9
+Homepage: http://gcc.gnu.org/
+Description: GCC support library
+ Shared version of the support library, a library of internal subroutines
+ that GCC uses to overcome shortcomings of particular machines, or
+ special needs for some languages.
+
+Package: libgmp10
+Architecture: amd64
+Version: 2:6.3.0+dfsg-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gmp
+Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Installed-Size: 882
+Depends: libc6 (>= 2.38)
+Breaks: postgresql-pgmp (<< 1.0.3-1)
+Filename: pool/main/libgmp10_2%3a6.3.0+dfsg-3_amd64.deb
+Size: 560220
+MD5sum: 3f1bfa704b2effe9fe6d7ea1f8776c26
+SHA1: 63366c7a4935ec3db46d67fbe6d4c073b0c9fafb
+SHA256: d0d0265eb01770f17afd0f7c8c0622f80479dcfbbe13653a0debeec61464e622
+SHA512: dbe5c8a464a794d869b852500a109085a35488f93ce7c141a3d8143c86ef898db7f1488c7f773043e05f995e7413be18050e24a715758019b47331c4c1aa68aa
+Homepage: https://gmplib.org/
+Description: Multiprecision arithmetic library
+ GNU MP is a programmer's library for arbitrary precision
+ arithmetic (ie, a bignum package).  It can operate on signed
+ integer, rational, and floating point numeric types.
+ .
+ It has a rich set of functions, and the functions have a regular
+ interface.
+
+Package: libgnutls30t64
+Architecture: amd64
+Version: 3.8.9-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gnutls28
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Installed-Size: 3495
+Provides: libgnutls30 (= 3.8.9-3)
+Depends: libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libhogweed6t64 (>= 3.10), libidn2-0 (>= 2.0.0), libnettle8t64 (>= 3.10), libp11-kit0 (>= 0.25.1), libtasn1-6 (>= 4.14), libunistring5 (>= 1.1)
+Suggests: gnutls-bin
+Breaks: libgnutls30 (<< 3.8.9-3)
+Replaces: libgnutls30
+Filename: pool/main/libgnutls30t64_3.8.9-3_amd64.deb
+Size: 1465184
+MD5sum: 2c77caaf1918d7f0716a39cdc633d8c1
+SHA1: 0d59d36bd1ce5f8cf867d11fc28df6ed26ae6149
+SHA256: 85b17b2855b424e4ff30cf01df5542d3e93aabc740ea2d27da56a7b7d4ea7999
+SHA512: b6ccf10deb2b611cc15866c040931e409b67f057c971a29d3b8c735fd9c8030acbf003d2ac1cad246d8267d094647357357f233531ca735c90c0c8f74b30f7ef
+Homepage: https://www.gnutls.org/
+Description: GNU TLS library - main runtime library
+ GnuTLS is a portable library which implements the Transport Layer
+ Security (TLS 1.0, 1.1, 1.2, 1.3) and Datagram
+ Transport Layer Security (DTLS 1.0, 1.2) protocols.
+ .
+ GnuTLS features support for:
+  - certificate path validation, as well as DANE and trust on first use.
+  - the Online Certificate Status Protocol (OCSP).
+  - public key methods, including RSA and Elliptic curves, as well as password
+    and key authentication methods such as SRP and PSK protocols.
+  - all the strong encryption algorithms, including AES and Camellia.
+  - CPU-assisted cryptography with VIA padlock and AES-NI instruction sets.
+  - HSMs and cryptographic tokens, via PKCS #11.
+ .
+ This package contains the main runtime library.
+
+Package: libgssapi-krb5-2
+Architecture: amd64
+Version: 1.21.3-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: krb5
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 434
+Depends: libkrb5-3 (= 1.21.3-5), libc6 (>= 2.38), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkrb5support0 (= 1.21.3-5)
+Suggests: krb5-doc, krb5-user
+Filename: pool/main/libgssapi-krb5-2_1.21.3-5_amd64.deb
+Size: 138232
+MD5sum: 83a1b1614a2b5b1b0a5119f34567d406
+SHA1: 89bdd8bf064018531f12aab495c0a6f2240bed6a
+SHA256: 53678c63919fc717816941947a9d275be8d6cb101a3753ae8fda0cf6e752d9d7
+SHA512: 6d4e6c281fc425171fe64c4b1d13b509b73f33583858b8b52632ac5f90655d69d72f580a93b47c51f4e6e5009860621df30653d5fc8c45b33b6d126fc33ce8f1
+Homepage: https://web.mit.edu/kerberos/
+Description: MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ Kerberos is a system for authenticating users and services on a network.
+ Kerberos is a trusted third-party service.  That means that there is a
+ third party (the Kerberos server) that is trusted by all the entities on
+ the network (users and services, usually called "principals").
+ .
+ This is the MIT reference implementation of Kerberos V5.
+ .
+ This package contains the runtime library for the MIT Kerberos
+ implementation of GSS-API used by applications and Kerberos clients.
+
+Package: libhogweed6t64
+Architecture: amd64
+Version: 3.10.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: nettle
+Maintainer: Magnus Holmgren <holmgren@debian.org>
+Installed-Size: 483
+Provides: libhogweed6 (= 3.10.1-1)
+Depends: libc6 (>= 2.14), libgmp10 (>= 2:6.3.0+dfsg), libnettle8t64
+Breaks: libhogweed6 (<< 3.10.1-1)
+Replaces: libhogweed6
+Filename: pool/main/libhogweed6t64_3.10.1-1_amd64.deb
+Size: 335240
+MD5sum: 51e773a48a28fddd423e2f298671f75b
+SHA1: f18c65851945accdac8706a6175eb94dbeb70912
+SHA256: b059ed155115ac09da295322de48ee1ed58ef5fa45edcc9e12ff0e94636ef25f
+SHA512: d9d127aefef45df44f33145b75449ae30a7e20b674e9d4425af4cffd2bada7b32c5bd0c25429471f61949c4a96311e68d2e91f593334211f5d945c765c347c14
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: low level cryptographic library (public-key cryptos)
+ Nettle is a cryptographic library that is designed to fit easily in more or
+ less any context: In crypto toolkits for object-oriented languages (C++,
+ Python, Pike, ...), in applications like LSH or GNUPG, or even in kernel
+ space.
+ .
+ It tries to solve a problem of providing a common set of cryptographic
+ algorithms for higher-level applications by implementing a
+ context-independent set of cryptographic algorithms. In that light, Nettle
+ doesn't do any memory allocation or I/O, it simply provides the
+ cryptographic algorithms for the application to use in any environment and
+ in any way it needs.
+ .
+ This package contains the asymmetric cryptographic algorithms, which,
+ require the GNU multiple precision arithmetic library (libgmp) for
+ their large integer computations.
+
+Package: libidn2-0
+Architecture: amd64
+Version: 2.3.8-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libidn2
+Maintainer: Debian Libidn team <help-libidn@gnu.org>
+Installed-Size: 446
+Depends: libc6 (>= 2.14), libunistring5 (>= 1.1)
+Filename: pool/main/libidn2-0_2.3.8-2_amd64.deb
+Size: 109096
+MD5sum: c12f652b328832486b6992d355e52c29
+SHA1: 3c7a11b95bf17674f57763834134ebd4214f87ff
+SHA256: 90b039bcdc4578f8e1c4935adf8dbb525e36a164deefdbbb8c45bac347d48278
+SHA512: 0916f93e1f9a5b52aee44413db73e2f56a45cf3bbde4f6900dc1a5e8643704fb887ecdd464da4d1838526ff44b19abf82d869b8a5ed1234b3c4d9f1cd3d796af
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+Description: Internationalized domain names (IDNA2008/TR46) library
+ Libidn2 implements the revised algorithm for internationalized domain
+ names called IDNA2008/TR46.
+ .
+ This package contains runtime libraries.
+
+Package: libjson-c5
+Architecture: amd64
+Version: 0.18+ds-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: json-c
+Maintainer: Nicolas Mora <babelouest@debian.org>
+Installed-Size: 112
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libjson-c5_0.18+ds-1_amd64.deb
+Size: 45956
+MD5sum: 2afaa0abf1f11e7f2d5aa1e789148632
+SHA1: 748b3f2033851aab07d1501f91a7ce3d1e87bc75
+SHA256: 4fbd5fb4d54c626f05d68abf38a31533fbf1bf4a87068696abe041ee9c974fe0
+SHA512: cb3a691a91bea2e384960eb04c90dae28bc45105e90a740addea6986936027038274de93b2698c94ab9c276439ea25584851805e0449c83d338bc52fad673b13
+Homepage: https://github.com/json-c/json-c/wiki
+Description: JSON manipulation library - shared library
+ This library allows you to easily construct JSON objects in C,
+ output them as JSON formatted strings and parse JSON formatted
+ strings back into the C representation of JSON objects.
+
+Package: libk5crypto3
+Architecture: amd64
+Version: 1.21.3-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: krb5
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 266
+Depends: libc6 (>= 2.38), libkrb5support0 (= 1.21.3-5)
+Suggests: krb5-doc, krb5-user
+Breaks: libgssapi-krb5-2 (<= 1.18~), libkrb5-3 (<= 1.18~)
+Filename: pool/main/libk5crypto3_1.21.3-5_amd64.deb
+Size: 81540
+MD5sum: d2d266db6727441772fab59d862e0c83
+SHA1: d91483c04c916f43fccfa9983cdba5ee38025b84
+SHA256: 3368c4b8fd7f0172ba0f1cbd31d150d9ab3c67cc3f4bc3a4c77d895ade0701c4
+SHA512: cd4e8918a9942999e79cd9eed04428d517d8ee2bf54c57c41a0b5d5fcaaa94e7275575aec03ad6b334b26d7ad53dd10248bcdf5a0728a67bb818c0284fd2eb81
+Homepage: https://web.mit.edu/kerberos/
+Description: MIT Kerberos runtime libraries - Crypto Library
+ Kerberos is a system for authenticating users and services on a network.
+ Kerberos is a trusted third-party service.  That means that there is a
+ third party (the Kerberos server) that is trusted by all the entities on
+ the network (users and services, usually called "principals").
+ .
+ This is the MIT reference implementation of Kerberos V5.
+ .
+ This package contains the runtime cryptography libraries used by
+ applications and Kerberos clients.
+
+Package: libkeyutils1
+Architecture: amd64
+Version: 1.6.3-6
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: keyutils
+Maintainer: Christian Kastner <ckk@debian.org>
+Installed-Size: 41
+Depends: libc6 (>= 2.14)
+Filename: pool/main/libkeyutils1_1.6.3-6_amd64.deb
+Size: 9456
+MD5sum: d94a241f2f7ab7edf5b6fb049fde8380
+SHA1: 510fbc305d8dc86f0279c13f77fa06c4c1a6c75f
+SHA256: 0b11ad17be0300b63ad4eeb4c6450fed24d34b7b740f23e5363dcb29ee6d5eba
+SHA512: 1bfaf38274414e206f2a373c3d4401c7a230af394ef45286de19c0066a590366bf2444fda9840a7c16ecfaaa1f1f5be0ffdc196c26a3f950f89fa636e8c62154
+Homepage: https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git
+Description: Linux Key Management Utilities (library)
+ Keyutils is a set of utilities for managing the key retention facility in the
+ kernel, which can be used by filesystems, block devices and more to gain and
+ retain the authorization and encryption keys required to perform secure
+ operations.
+ .
+ This package provides a wrapper library for the key management facility system
+ calls.
+
+Package: libkrb5-3
+Architecture: amd64
+Version: 1.21.3-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: krb5
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 1074
+Depends: libkrb5support0 (= 1.21.3-5), libc6 (>= 2.38), libcom-err2 (>= 1.43.9), libk5crypto3 (>= 1.20), libkeyutils1 (>= 1.5.9), libssl3t64 (>= 3.0.0)
+Recommends: krb5-locales
+Suggests: krb5-doc, krb5-user
+Breaks: libapache2-mod-auth-kerb (<= 5.4-2.4)
+Filename: pool/main/libkrb5-3_1.21.3-5_amd64.deb
+Size: 326308
+MD5sum: da76169a9e47f1f6d589831590aa92b3
+SHA1: 9c3c589e4650276987127e9c521913d39aafd5ed
+SHA256: 7e286fff31330a174a0df0ddfee19e388d7b1825f684aa55a3b62bcab5737c9a
+SHA512: ee44da1724b7aa9fbe8002c377d42369ea648ec2d024d49ab236246970bc2f671cc5dc32d8889d9ffa37e9b93c745973ac325b78e98ef6ab8d1ef4fb8bf9f743
+Homepage: https://web.mit.edu/kerberos/
+Description: MIT Kerberos runtime libraries
+ Kerberos is a system for authenticating users and services on a network.
+ Kerberos is a trusted third-party service.  That means that there is a
+ third party (the Kerberos server) that is trusted by all the entities on
+ the network (users and services, usually called "principals").
+ .
+ This is the MIT reference implementation of Kerberos V5.
+ .
+ This package contains the runtime library for the main Kerberos v5 API
+ used by applications and Kerberos clients.
+
+Package: libkrb5support0
+Architecture: amd64
+Version: 1.21.3-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: krb5
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 137
+Depends: libc6 (>= 2.38)
+Breaks: krb5-admin-server (<< 1.20.1-4~), krb5-kdc (<< 1.20.1-4~), krb5-pkinit (<< 1.20.1-4~), krb5-user (<< 1.20.1-4~), libgssapi-krb5-2 (<< 1.20), libk5crypto3 (<< 1.20.1-4~), libkadm5clnt-mit9 (<< 1.13~alpha1-1), libkadm5srv-mit12 (<< 1.20.1-4~), libkadm5srv-mit9 (<< 1.13~alpha1-1), libkdb5-10t64 (<< 1.20.1-4~), libkdb5-8 (<< 1.16), libkrb5-3 (<< 1.20.1-4~)
+Filename: pool/main/libkrb5support0_1.21.3-5_amd64.deb
+Size: 33036
+MD5sum: ef79c5f878cdafd51e9657a23be42a35
+SHA1: f03fd2e9780012bf0c4fb68eccc7701d54b14e19
+SHA256: 15254b79d38d3f3abdc9385ccd56e0a84fc67738ec5af1fcd5e2723b0ef38b92
+SHA512: c89f07d37b43ddf61c809d136c3564b6246f834226331b406977d2db5be837d3594007b266784d229f165aacc88f7c1a3c1a9fa1844f11fc20bbdc66002fc6f9
+Homepage: https://web.mit.edu/kerberos/
+Description: MIT Kerberos runtime libraries - Support library
+ Kerberos is a system for authenticating users and services on a network.
+ Kerberos is a trusted third-party service.  That means that there is a
+ third party (the Kerberos server) that is trusted by all the entities on
+ the network (users and services, usually called "principals").
+ .
+ This is the MIT reference implementation of Kerberos V5.
+ .
+ This package contains an internal runtime support library used by other
+ Kerberos libraries.
+
+Package: libldap2
+Architecture: amd64
+Version: 2.6.10+dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openldap
+Maintainer: Debian OpenLDAP Maintainers <pkg-openldap-devel@lists.alioth.debian.org>
+Installed-Size: 576
+Depends: libc6 (>= 2.38), libsasl2-2 (>= 2.1.28+dfsg1), libssl3t64 (>= 3.0.0)
+Recommends: libldap-common
+Filename: pool/main/libldap2_2.6.10+dfsg-1_amd64.deb
+Size: 193576
+MD5sum: fdbf173c3f3056406044b3dedc2c1617
+SHA1: 156554a5a8064d450c2103819c5e1901f2482ef9
+SHA256: 60069e4a550ca890113fa89d3001417781b18e146ec5d637d31e368dec9909bd
+SHA512: f5e4a5429015271685ba7494fa8fee2fcc3690fd5d7d301324bc0a6408811d50128230d2d4aa27cceb2b7f1c64f4c8a0242f7958ac50323a56021644e9ca71cc
+Homepage: https://www.openldap.org/
+Description: OpenLDAP libraries
+ These are the run-time libraries for the OpenLDAP (Lightweight Directory
+ Access Protocol) servers and clients.
+
+Package: liblzma5
+Architecture: amd64
+Version: 5.8.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: xz-utils
+Maintainer: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>
+Installed-Size: 435
+Depends: libc6 (>= 2.34)
+Breaks: liblzma2 (<< 5.1.1alpha+20110809-3~)
+Filename: pool/main/liblzma5_5.8.1-1_amd64.deb
+Size: 309344
+MD5sum: e461cb98e149d01308b93674eafe975b
+SHA1: 1e2be10fe484cd4b6c6fbded82e09ab216d07019
+SHA256: 3a4b863e62478b1895909c5d3b719da0395d6fe6da46f2218db2b0436e0fe892
+SHA512: ce669dd4cd758caef4b5530a8f61dccce7db5b8a0048cd36ff5a415955a56417bf1a5b4e0d757174d0eec7caf0227baf521aa89f3609714c3fcfd8f8bcf0f500
+Homepage: https://tukaani.org/xz/
+Description: XZ-format compression library
+ XZ is the successor to the Lempel-Ziv/Markov-chain Algorithm
+ compression format, which provides memory-hungry but powerful
+ compression (often better than bzip2) and fast, easy decompression.
+ .
+ The native format of liblzma is XZ; it also supports raw (headerless)
+ streams and the older LZMA format used by lzma. (For 7-Zip's related
+ format, use the p7zip package instead.)
+
+Package: libmd0
+Architecture: amd64
+Version: 1.1.0-2+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmd (1.1.0-2)
+Maintainer: Guillem Jover <guillem@debian.org>
+Installed-Size: 94
+Depends: libc6 (>= 2.33)
+Filename: pool/main/libmd0_1.1.0-2+b1_amd64.deb
+Size: 36272
+MD5sum: b19d4b4209fcbc0a387d8563f7b50e27
+SHA1: b74e47ea74c82c695f1d18c5473851e1882392ce
+SHA256: 7244ec3839b61fac0c1884fe08aaa040f26e8f1f35f1f5d3482eacefd30d1b44
+SHA512: 1bca99d6e63a750da1a61d98de3b90273541c3509744985cc45a7ceb6040df87795bca01ac07bf5266bba2ccca9bb9f1d86ef355a0c11ea4a6898565d69919f1
+Homepage: https://www.hadrons.org/software/libmd/
+Description: message digest functions from BSD systems - shared library
+ The libmd library provides various message digest ("hash") functions,
+ as found on various BSDs on a library with the same name and with a
+ compatible API.
+
+Package: libmount1
+Architecture: amd64
+Version: 2.41-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: util-linux
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Installed-Size: 565
+Depends: libblkid1 (= 2.41-5), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Suggests: cryptsetup-bin
+Filename: pool/main/libmount1_2.41-5_amd64.deb
+Size: 208788
+MD5sum: d72fc0f5a34f1310c5faf55441cec855
+SHA1: a82622f9dbedc5d438d8791f4e3a59f6f9976d88
+SHA256: cd9efc7addd2556062f6d148b502e38a64e08c0ab220806219cfffd865f0f6f6
+SHA512: 32d94931eaa0afff2d0a37837782d06fc232a5aa4ee9a2f85335d9b13add16335071ebf926e9729303a534d450213e3a483106f5742ca4cacd37576bac0d7641
+Homepage: https://github.com/util-linux/util-linux
+Description: device mounting library
+ This device mounting library is used by mount and umount helpers.
+
+Package: libmspack0t64
+Architecture: amd64
+Version: 0.11-1.1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libmspack (0.11-1.1)
+Maintainer: Marc Dequènes (Duck) <Duck@DuckCorp.org>
+Installed-Size: 113
+Provides: libmspack0 (= 0.11-1.1+b1)
+Depends: libc6 (>= 2.14)
+Breaks: libmspack0 (<< 0.11-1.1)
+Replaces: libmspack0
+Filename: pool/main/libmspack0t64_0.11-1.1+b1_amd64.deb
+Size: 53004
+MD5sum: dd3d939194443ef2bc2a9f2be0a56f4b
+SHA1: 64b6e41d5485819a80008e441d9b48a6e6930f25
+SHA256: b6039006e2758fa91a0e02ea1cbeded53ae0a5955298e1b0dddbe5a91784b510
+SHA512: c75a00749fc1ebea29003b0cbf41ed2b80fbd1c1ecce8673f9cd9cc371d814f69d28a08e20f17ad4ea395b6847daafe2e556f40df2299e46c06e99ec31e27e01
+Homepage: https://www.cabextract.org.uk/libmspack/
+Description: library for Microsoft compression formats (shared library)
+ The purpose of libmspack is to provide both compression and decompression of
+ some loosely related file formats used by Microsoft. The intention is to
+ support all of the following formats: COMPRESS.EXE [SZDD],
+ Microsoft Help (.HLP), COMPRESS.EXE [KWAJ], Microsoft Cabinet (.CAB),
+ HTML Help (.CHM), Microsoft eBook (.LIT), Windows Imaging Format (.WIM),
+ Exchange Offline Address Book (.LZX).
+
+Package: libncursesw6
+Architecture: amd64
+Version: 6.5+20250216-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ncurses
+Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Installed-Size: 419
+Depends: libtinfo6 (= 6.5+20250216-2), libc6 (>= 2.34)
+Recommends: libgpm2
+Filename: pool/main/libncursesw6_6.5+20250216-2_amd64.deb
+Size: 135484
+MD5sum: 66fceca527187dbbfd8341fded0d77a4
+SHA1: 9e4d02ea5bb9018fff66731a7772086ac2333d7f
+SHA256: 47baa2e11579583654583a066b69bd5a5d2f22423081f707ed6c0c3ba6d538b7
+SHA512: 52773e0af928ae1a1b8a88e056f30f1a71e12a61b17b2c784234279495398167d85315b28f0a1a0787f0682521c566a4b9276d34256052469686944036857a8b
+Homepage: https://invisible-island.net/ncurses/
+Description: shared libraries for terminal handling (wide character support)
+ The ncurses library routines are a terminal-independent method of
+ updating character screens with reasonable optimization.
+ .
+ This package contains the shared libraries necessary to run programs
+ compiled with ncursesw, which includes support for wide characters.
+
+Package: libnettle8t64
+Architecture: amd64
+Version: 3.10.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: nettle
+Maintainer: Magnus Holmgren <holmgren@debian.org>
+Installed-Size: 560
+Provides: libnettle8 (= 3.10.1-1)
+Depends: libc6 (>= 2.17)
+Breaks: libnettle8 (<< 3.10.1-1)
+Replaces: libnettle8
+Filename: pool/main/libnettle8t64_3.10.1-1_amd64.deb
+Size: 305436
+MD5sum: 3cb9ab304fc612e62f2caeaacdfb38d9
+SHA1: 706ed322be3f8c5eaef0fa1e1fc9529e6320e53d
+SHA256: 1b03d4a9cd9c8143ba50fe6396f36937e901a317d492d179f4596862c1731cfe
+SHA512: 947bcdd2e52f46cd5bab0f0ca883ce945d712dcf56d08647fe335dadd98123c9ec2be3f91ca07b2fac4ac877555b445bacc29b7b724917cbcd1fa35fb9c5f8f0
+Homepage: https://www.lysator.liu.se/~nisse/nettle/
+Description: low level cryptographic library (symmetric and one-way cryptos)
+ Nettle is a cryptographic library that is designed to fit easily in more or
+ less any context: In crypto toolkits for object-oriented languages (C++,
+ Python, Pike, ...), in applications like LSH or GNUPG, or even in kernel
+ space.
+ .
+ It tries to solve a problem of providing a common set of cryptographic
+ algorithms for higher-level applications by implementing a
+ context-independent set of cryptographic algorithms. In that light, Nettle
+ doesn't do any memory allocation or I/O, it simply provides the
+ cryptographic algorithms for the application to use in any environment and
+ in any way it needs.
+ .
+ This package contains the symmetric and one-way cryptographic
+ algorithms. To avoid having this package depend on libgmp, the
+ asymmetric cryptos reside in a separate library, libhogweed.
+
+Package: libnewt0.52
+Architecture: amd64
+Version: 0.52.25-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: newt
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Installed-Size: 365
+Depends: libc6 (>= 2.38), libslang2 (>= 2.2.4)
+Recommends: libfribidi0
+Filename: pool/main/libnewt0.52_0.52.25-1_amd64.deb
+Size: 60040
+MD5sum: f22049ae9928dde8259b157cdd0175bd
+SHA1: d72af305e6d3fad0c19ff7e845a70f33e8c605f0
+SHA256: 083faa786377345d00669886b50eb4b3767d572518a668e94cda1ae34d027d28
+SHA512: 019489798ce07ed2965e12fa0e6abdcd5602eda4d361c8b2b0e34aa7e7dede0cf1229b3ae1ce6a20e05fd7e973dffbce582b5b9058e479486ee649cf9bc2f0a3
+Homepage: https://pagure.io/newt
+Description: Not Erik's Windowing Toolkit - text mode windowing with slang
+ Newt is a windowing toolkit for text mode built from the slang library.
+ It allows color text mode applications to easily use stackable windows,
+ push buttons, check boxes, radio buttons, lists, entry fields, labels,
+ and displayable text. Scrollbars are supported, and forms may be nested
+ to provide extra functionality. This package contains the shared library
+ for programs that have been built with newt.
+
+Package: libnghttp2-14
+Architecture: amd64
+Version: 1.64.0-1.1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: nghttp2
+Maintainer: Tomasz Buchert <tomasz@debian.org>
+Installed-Size: 229
+Depends: libc6 (>= 2.17)
+Filename: pool/main/libnghttp2-14_1.64.0-1.1_amd64.deb
+Size: 75960
+MD5sum: be477fe14db067cc30059ed0aa9cdabe
+SHA1: 4d344d8bcb21f660ca3b4dad77b975f047b0b29e
+SHA256: 669cf255390473a9d85ccec07e84dc4f0c8df881327d203bddbecee1cafb107b
+SHA512: 27db1371846bceec34881fe00377ffac5551775621ed12d60606e1a49fa7eb885282813f3cdeff72ef061c2f224b845b75942375f4494928c36beb6984a091e7
+Homepage: https://nghttp2.org/
+Description: library implementing HTTP/2 protocol (shared library)
+ This is an implementation of the Hypertext Transfer Protocol version
+ 2 in C. The framing layer of HTTP/2 is implemented as a reusable C
+ library.
+ .
+ This package installs a shared library.
+
+Package: libnghttp3-9
+Architecture: amd64
+Version: 1.8.0-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: nghttp3
+Maintainer: Debian Curl Maintainers <team+curl@tracker.debian.org>
+Installed-Size: 201
+Depends: libc6 (>= 2.14)
+Filename: pool/main/libnghttp3-9_1.8.0-1_amd64.deb
+Size: 67656
+MD5sum: 6b1f90e4153530a76878e9fde0244c66
+SHA1: ec2a18da55b53e48472fc88c9893b0c574d4fc3b
+SHA256: 388e4c33b72829cbf0d098afdc8539fa5ba7458eddb077f5538fdb4d5538716b
+SHA512: 1194b6ec1e16b0c65ebca3c9ea46a6d52b060939f62c6c04112689de730e9b0673d6f511cf10874c1e86781ed2f6702b237371639e7a1a4749408129c0ff9dbf
+Homepage: https://github.com/ngtcp2/nghttp3
+Description: HTTP/3 library with QUIC and QPACK (library)
+ nghttp3 implements HTTP/3 functions in C. For now it supports several
+ HTTP actions like request, response and server push.
+ .
+ This package contains the shared library.
+
+Package: libp11-kit0
+Architecture: amd64
+Version: 0.25.5-3
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: p11-kit
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Installed-Size: 1882
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4)
+Filename: pool/main/libp11-kit0_0.25.5-3_amd64.deb
+Size: 425240
+MD5sum: d27fc7a8b7a7baac77b087b96d69d143
+SHA1: b04bc908531c41504c4197e2e1dc4fca6e820b4e
+SHA256: 784bf2063e166c8bc851a32623b74ebd85c499043a9d57c5bbd64fa63447f45a
+SHA512: eda7e5f3420520e8159726afe2078f5286c50e24028d8f063edb09d34aa702f0f9f0d9d25c21502e2a4690d7b872a1edf04b375ef4f9b14dfc753fb7c4309912
+Homepage: https://p11-glue.github.io/p11-glue/p11-kit.html
+Description: library for loading and coordinating access to PKCS#11 modules - runtime
+ The p11-kit library provides a way to load and enumerate Public-Key
+ Cryptography Standard #11 modules, along with a standard configuration
+ setup for installing PKCS#11 modules so that they're discoverable. It
+ also solves problems with coordinating the use of PKCS#11 by different
+ components or libraries living in the same process.
+ .
+ This package contains the shared library required for applications loading
+ and accessing PKCS#11 modules.
+
+Package: libpam-modules-bin
+Architecture: amd64
+Version: 1.7.0-5
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: pam
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 206
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.3.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsystemd0 (>= 254)
+Replaces: libpam-modules (<< 1.5.2-5~)
+Filename: pool/main/libpam-modules-bin_1.7.0-5_amd64.deb
+Size: 49116
+MD5sum: a6c7ea0cf7c66828445774c7c3c7ccc8
+SHA1: ebc3c6714ae37f732db326e26bf889fccc6f4434
+SHA256: cc72066d008444317738e8e931d6131b301466b4e2dd5ef5baa75fb1a45d61a7
+SHA512: 796bf14b6eec13e94b05e94e975b63230295d3eff7a50ab0b3caa1344c8d52a1b4da2dd3c48775ddbe028e9e9808e509877debdcec71ca7f96370b493968cc49
+Homepage: http://www.linux-pam.org/
+Description: Pluggable Authentication Modules for PAM - helper binaries
+ This package contains helper binaries used by the standard set of PAM
+ modules in the libpam-modules package.
+
+Package: libpam-modules
+Architecture: amd64
+Version: 1.7.0-5
+Multi-Arch: same
+Priority: required
+Section: admin
+Source: pam
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 923
+Provides: libpam-mkhomedir, libpam-motd, libpam-umask
+Pre-Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libcrypt1 (>= 1:4.3.0), libdb5.3t64, libpam0g (>= 1.4.1), libselinux1 (>= 3.1~), libsystemd0 (>= 254), debconf (>= 0.5) | debconf-2.0, libpam-modules-bin (= 1.7.0-5)
+Conflicts: libpam-mkhomedir, libpam-motd, libpam-umask
+Replaces: libpam-umask, libpam0g-util
+Filename: pool/main/libpam-modules_1.7.0-5_amd64.deb
+Size: 178696
+MD5sum: e23fe049a9c98324298ccc072ef40372
+SHA1: 5975b79ea553d14acd81c477220c3bef32d93620
+SHA256: 9679ade117f8775ac0471f48a92652ab8e8dcda4e2ff06de75158cded9cfd83c
+SHA512: e82c1585632dfd0e355eba7d0d5deb8c46e33b2a8ad08f749da27e27719fecd03cedc5a129e8e9d45214d07417629a6e486831a374f67ea4d74601061925dd59
+Homepage: http://www.linux-pam.org/
+Description: Pluggable Authentication Modules for PAM
+ This package completes the set of modules for PAM. It includes the
+  pam_unix.so module as well as some specialty modules.
+
+Package: libpam-runtime
+Architecture: all
+Version: 1.7.0-5
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: pam
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 1028
+Depends: debconf (>= 0.5) | debconf-2.0, debconf (>= 1.5.19) | cdebconf, libpam-modules (>= 1.0.1-6)
+Breaks: libpam-modules (<< 1.7.0), libpam-modules-bin (<< 1.7.0)
+Replaces: libpam-modules (<< 1.7.0), libpam-modules-bin (<< 1.7.0)
+Filename: pool/main/libpam-runtime_1.7.0-5_all.deb
+Size: 248720
+MD5sum: 33352d4b91bffa6bf074b837862f8029
+SHA1: 14bae5b5fd64a19b3fb77c220fd58d2dee519dc3
+SHA256: b02792c9ed6174db695a653b95ef3629fdac3a73ba1eff1754ab161b5711bfbf
+SHA512: d6d932b9e430b46255f326a9a7b31ecc2815e00ce1020d704bb09947d71ef9ee0846ce3c9b111983d5449cbc0ce58c5a7fbce950229fc62ebe41029304300fcf
+Homepage: http://www.linux-pam.org/
+Description: Runtime support for the PAM library
+ Contains configuration files and  directories required for
+ authentication  to work on Debian systems.  This package is required
+ on almost all installations.
+
+Package: libpam0g
+Architecture: amd64
+Version: 1.7.0-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pam
+Maintainer: Sam Hartman <hartmans@debian.org>
+Installed-Size: 194
+Depends: libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), debconf (>= 0.5) | debconf-2.0
+Suggests: libpam-doc
+Breaks: libpam0t64 (<< 1.5.3-5)
+Replaces: libpam0g-util, libpam0t64 (<< 1.5.3-5)
+Filename: pool/main/libpam0g_1.7.0-5_amd64.deb
+Size: 69880
+MD5sum: 85eb956ec02cc01d4db1534a0c3a6dcd
+SHA1: 87c6d4233ce6751ce11502e8663e5d8cf75de72f
+SHA256: 4f5bde27d8df2de6ea8990319b42d9974f56a3ba9907ce7296fd0f8964fc9fb1
+SHA512: 3abe0ea31a0dacea7cc1783a80e96fe251af493debbc568f992be0d2a881d381da7f9ca0fdc9f6d5bffbd99e796677666d3e9d742725ea6f4b9da24abd4b2f6d
+Homepage: http://www.linux-pam.org/
+Description: Pluggable Authentication Modules library
+ Contains the shared library for Linux-PAM, a library that enables the
+ local system administrator to choose how applications authenticate users.
+ In other words, without rewriting or recompiling a PAM-aware application,
+ it is possible to switch between the authentication mechanism(s) it uses.
+ One may entirely upgrade the local authentication system without touching
+ the applications themselves.
+
+Package: libpcre2-8-0
+Architecture: amd64
+Version: 10.46-1~deb13u1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pcre2
+Maintainer: Matthew Vernon <matthew@debian.org>
+Installed-Size: 774
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libpcre2-8-0_10.46-1~deb13u1_amd64.deb
+Size: 298536
+MD5sum: 9e63b5d51cbde99cee8aa2f33a5cba88
+SHA1: 1594986c3db12e53c6d738df0926766b852e8e9d
+SHA256: 6aa452af6a07e34498bf8e734e8789c9dd602fb34f12572e62dc1bba4889a60e
+SHA512: 04287ae81eb915dcf15dc2fa7fc97d4c6fb4a99603969ae09619d9458eaa2a0fbfc4daccd6f8c58d6bb0be23f1e59f8d9c54de89d2108f547a1ffcb9caf5626f
+Homepage: https://github.com/PCRE2Project/pcre2
+Description: New Perl Compatible Regular Expression Library- 8 bit runtime files
+ This is PCRE2, the new implementation of PCRE, a library of functions
+ to support regular expressions whose syntax and semantics are as
+ close as possible to those of the Perl 5 language. New projects
+ should use this library in preference to the older library,
+ confusingly called pcre3 in Debian.
+ .
+ This package contains the 8 bit runtime library, which operates on
+ ASCII and UTF-8 input.
+
+Package: libpopt0
+Architecture: amd64
+Version: 1.19+dfsg-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: popt
+Maintainer: Håvard F. Aasen <havard.f.aasen@pfft.no>
+Installed-Size: 245
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libpopt0_1.19+dfsg-2_amd64.deb
+Size: 43844
+MD5sum: d6f75bac044cd1ddc1b3496962b3b26d
+SHA1: af7136f8681de0761c9694916da46c8def77c4e2
+SHA256: 07f649b706852af937654295697dcfc7858f3295718ec18681dce1704663e4f2
+SHA512: 32198e87a204d797e740bee1a852a477054c35cb8455d09b6ad97b54b8793bd393d8031d7018d9781456f2651a52929612d2067fcea7090e3f706730fcc44e50
+Homepage: https://github.com/rpm-software-management/popt
+Description: lib for parsing cmdline parameters
+ Popt was heavily influenced by the getopt() and getopt_long() functions,
+ but it allows more powerful argument expansion. It can parse arbitrary
+ argv[] style arrays and automatically set variables based on command
+ line arguments. It also allows command line arguments to be aliased via
+ configuration files and includes utility functions for parsing arbitrary
+ strings into argv[] arrays using shell-like rules.
+ .
+ This package contains the runtime library and locale data.
+
+Package: libproc2-0
+Architecture: amd64
+Version: 2:4.0.4-9
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: procps
+Maintainer: Craig Small <csmall@debian.org>
+Installed-Size: 237
+Depends: libc6 (>= 2.38), libsystemd0
+Replaces: procps (<< 1:3.3.2-1)
+Filename: pool/main/libproc2-0_2%3a4.0.4-9_amd64.deb
+Size: 65596
+MD5sum: c446e0ae1fbcab149c5b386d3a680e79
+SHA1: 023abaa2f21ffba84247a595f46ccfd057547582
+SHA256: c9d61caab1b2ddfc3f17edb95be31b9809fcb2daf27d853dff615bc4ebd08b4b
+SHA512: a8abfaaaf12c64de453bc43e619d1e03b54649ed0cb5e78189bacba29b51467fe5b7e07b937ebcfbc1c88fabea9f899777cb2a7b27ae45d9ebffc89713e39951
+Homepage: https://gitlab.com/procps-ng/procps
+Description: library for accessing process information from /proc
+ The libproc2 library is a way of accessing information out of the /proc
+ filesystem.
+ .
+ This package contains the shared libraries necessary to run programs
+ compiled with libproc2.
+
+Package: libpsl5t64
+Architecture: amd64
+Version: 0.21.2-1.1+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libpsl (0.21.2-1.1)
+Maintainer: Tim Rühsen <tim.ruehsen@gmx.de>
+Installed-Size: 100
+Provides: libpsl5 (= 0.21.2-1.1+b1)
+Depends: libidn2-0 (>= 0.16), libc6 (>= 2.33), libunistring5 (>= 1.1)
+Recommends: publicsuffix (>= 20150507)
+Breaks: libpsl5 (<< 0.21.2-1.1)
+Replaces: libpsl5
+Filename: pool/main/libpsl5t64_0.21.2-1.1+b1_amd64.deb
+Size: 57188
+MD5sum: 09aa06d971ce5ff6d02b452c0e1f15f9
+SHA1: 721d9692ffd65ded56bf4de880f199ec188aa04f
+SHA256: 59d42bb1f9ebc0d1776fe616efb08a7a8568b05982e00f70b03c63863db768ab
+SHA512: bc85d6f65ea9d259d4b323bb6f50ea13ac2b2e0e91bce5db3ee274c90a2c5945f2ceb58b2981940d6f7a7f78e503c8aa5352295832cd67d78d88081657942fea
+Homepage: https://github.com/rockdaboot/libpsl
+Description: Library for Public Suffix List (shared libraries)
+ Libpsl allows checking domains against the Public Suffix List.
+ It can be used to avoid privacy-leaking 'super-cookies',
+ 'super domain' certificates, for domain highlighting purposes
+ sorting domain lists by site and more.
+ .
+ Please see https://publicsuffix.org for more detailed information.
+ .
+ This package contains runtime libraries.
+
+Package: libreadline8t64
+Architecture: amd64
+Version: 8.2-6
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: readline
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 485
+Provides: libreadline8 (= 8.2-6)
+Depends: readline-common, libc6 (>= 2.38), libtinfo6 (>= 6)
+Breaks: libreadline8 (<< 8.2-6)
+Replaces: libreadline8
+Filename: pool/main/libreadline8t64_8.2-6_amd64.deb
+Size: 168832
+MD5sum: 24c1a54df91ac48e0fb79b953bffe460
+SHA1: b094813d4ea39997a3a798b356961ab080b31428
+SHA256: eeadf2b5e755c9f183883feea2d9b5b28560284275d5f54d3e55d0923b1d0967
+SHA512: fc8746069ac084d215c1e8fafafbbf090ccbf19906b42d4ce45559c5b98de4594db513730c228f6748c11989f275666a5e822c43c1eaa871359f0813accfb17c
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: GNU readline and history libraries, run-time libraries
+ The GNU readline library aids in the consistency of user interface
+ across discrete programs that need to provide a command line
+ interface.
+ .
+ The GNU history library provides a consistent user interface for
+ recalling lines of previously typed input.
+
+Package: librtmp1
+Architecture: amd64
+Version: 2.4+20151223.gitfa8646d.1-2+b5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: rtmpdump (2.4+20151223.gitfa8646d.1-2)
+Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Installed-Size: 144
+Depends: libc6 (>= 2.34), libgmp10 (>= 2:6.3.0+dfsg), libgnutls30t64 (>= 3.8.1), libhogweed6t64, libnettle8t64, zlib1g (>= 1:1.1.4)
+Filename: pool/main/librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb
+Size: 58840
+MD5sum: 355aeaaf937d70dcc873a458f6244c6e
+SHA1: 890c75ffd3bd595233728f775acfa20693e53810
+SHA256: 93baa2004cbe6c8721b9e81beed078612540aef120970b4751305c51c6697368
+SHA512: 22a37e1252ec3419fec3481c8b99ef8410a1e3ae733feef7ccd12753012fc2868f9e04cf0dcf8744d702d61b51c5f388d37f89f2b994609d75f862c7cfcaaf5e
+Homepage: http://rtmpdump.mplayerhq.hu/
+Description: toolkit for RTMP streams (shared library)
+ A small dumper for media content streamed over the RTMP protocol (like BBC's
+ iPlayer high quality streams). Supplying an RTMP URL will result in a dumped
+ flv file, which can be played/transcoded with standard tools.
+ .
+ This package contains the shared libraries, header files needed by
+ programs that want to use librtmp.
+
+Package: libsasl2-2
+Architecture: amd64
+Version: 2.1.28+dfsg1-9
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: cyrus-sasl2
+Maintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>
+Installed-Size: 156
+Depends: libsasl2-modules-db (>= 2.1.28+dfsg1-9), libc6 (>= 2.38), libssl3t64 (>= 3.0.0)
+Recommends: libsasl2-modules (>= 2.1.28+dfsg1-9)
+Replaces: libsasl2
+Filename: pool/main/libsasl2-2_2.1.28+dfsg1-9_amd64.deb
+Size: 57512
+MD5sum: 35ad5deb812b880a16b7ae25bbfcc6b9
+SHA1: d33dd3ff8f88f8ae9a84bad1df925ea1b2ea0904
+SHA256: 66e49d7ae026811b49a0050f18b0325960a2625ffd1ff60d91b7844a815fa9d2
+SHA512: 2e9161abd3ddeeb61401b3a619503a6b35da424df8b1bad1836517278803126c78e7e87a93257712baa56d71a7450694fe60a1351283df692091b5c91e500e29
+Homepage: https://www.cyrusimap.org/sasl/
+Description: Cyrus SASL - authentication abstraction library
+ This is the Cyrus SASL API implementation, version 2.1.
+ .
+ SASL is the Simple Authentication and Security Layer, a method for
+ adding authentication support to connection-based protocols. To use
+ SASL, a protocol includes a command for identifying and
+ authenticating a user to a server and for optionally negotiating
+ protection of subsequent protocol interactions. If its use is
+ negotiated, a security layer is inserted between the protocol and the
+ connection. See RFC 2222 for more information.
+ .
+ Any of: ANONYMOUS, SCRAM, CRAM-MD5, DIGEST-MD5, GSSAPI (MIT or Heimdal
+ Kerberos 5), NTLM, OTP, PLAIN, or LOGIN can be used.
+
+Package: libsasl2-modules-db
+Architecture: amd64
+Version: 2.1.28+dfsg1-9
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: cyrus-sasl2
+Maintainer: Debian Cyrus Team <team+cyrus@tracker.debian.org>
+Installed-Size: 70
+Depends: libc6 (>= 2.14), libdb5.3t64
+Filename: pool/main/libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb
+Size: 19768
+MD5sum: 697b55318a5683646f3f4c637576f3f3
+SHA1: 8c66ab6412351683261d50959984811c0480087b
+SHA256: a5c38659fbd62c33c6d9bfa2be43e75a572d1818531aad32dd74d0a58cc4bd19
+SHA512: b1df5c98383444950246a66876eb43d3ea41d504fd42d325393da19e6ebd639e06bf7539c0ad7946decfc891dd75452a10ac5b08ce4469f63217143d83030022
+Homepage: https://www.cyrusimap.org/sasl/
+Description: Cyrus SASL - pluggable authentication modules (DB)
+ This is the Cyrus SASL API implementation, version 2.1. See package
+ libsasl2-2 and RFC 2222 for more information.
+ .
+ This package provides the DB plugin, which supports Berkeley DB lookups.
+
+Package: libseccomp2
+Architecture: amd64
+Version: 2.6.0-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libseccomp
+Maintainer: Kees Cook <kees@debian.org>
+Installed-Size: 201
+Depends: libc6 (>= 2.14)
+Filename: pool/main/libseccomp2_2.6.0-2_amd64.deb
+Size: 51712
+MD5sum: 6f3ecc3a1c0ddc47dd96b83f366596a1
+SHA1: 24123b32b6afb1f186a31ab8a2175dc438558653
+SHA256: 89d5138e05fb6a86b9afd8b54dc0fb4b14f4c27c05e6c5f767c2132bdf808531
+SHA512: dd09d9c921ca2c06c6689616d5ef2462f75d1b524cdb33ca417d2e86c70780b8b3ae6a9f7c102355b7db64449540247c2148c1cbb9513ccf6b91567054c336a0
+Homepage: https://github.com/seccomp/libseccomp
+Description: high level interface to Linux seccomp filter
+ This library provides a high level interface to constructing, analyzing
+ and installing seccomp filters via a BPF passed to the Linux Kernel's
+ prctl() syscall.
+
+Package: libselinux1
+Architecture: amd64
+Version: 3.8.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libselinux
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Installed-Size: 229
+Depends: libc6 (>= 2.38), libpcre2-8-0 (>= 10.22)
+Filename: pool/main/libselinux1_3.8.1-1_amd64.deb
+Size: 84680
+MD5sum: 6f70ae12d588cad7039e43c24449cc13
+SHA1: 44b247687c034c8a4142204f0827f7286614b354
+SHA256: 68bb8d32bd8d6d7d2f5952a169db03d1484b46ae1e52abccdec42a19dccea5d5
+SHA512: 73e2967dbd16a8fd65b553345bed2c618854baaeada2042363595ab1028936d363c8243f4e3497283d813ba83c6432801aa95e2f4600c049b6ed28a9776f2855
+Homepage: https://github.com/SELinuxProject
+Description: SELinux runtime shared libraries
+ This package provides the shared libraries for Security-enhanced
+ Linux that provides interfaces (e.g. library functions for the
+ SELinux kernel APIs like getcon(), other support functions like
+ getseuserbyname()) to SELinux-aware applications. Security-enhanced
+ Linux is a patch of the Linux kernel and a number of utilities with
+ enhanced security functionality designed to add mandatory access
+ controls to Linux.  The Security-enhanced Linux kernel contains new
+ architectural components originally developed to improve the security
+ of the Flask operating system. These architectural components provide
+ general support for the enforcement of many kinds of mandatory access
+ control policies, including those based on the concepts of Type
+ Enforcement, Role-based Access Control, and Multi-level Security.
+ .
+ libselinux1 provides an API for SELinux applications to get and set
+ process and file security contexts and to obtain security policy
+ decisions.  Required for any applications that use the SELinux
+ API. libselinux may use the shared libsepol to manipulate the binary
+ policy if necessary (e.g. to downgrade the policy format to an older
+ version supported by the kernel) when loading policy.
+
+Package: libsemanage-common
+Architecture: all
+Version: 3.8.1-1
+Multi-Arch: foreign
+Priority: optional
+Section: libs
+Source: libsemanage
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Installed-Size: 21
+Filename: pool/main/libsemanage-common_3.8.1-1_all.deb
+Size: 7812
+MD5sum: e27a7f67a7f2d8a78ccc5d7ff402a103
+SHA1: ed442bc1e7946d6bc82c2f846a3a99af63d0fe2c
+SHA256: 65375d886749c236bd1da4d9990b7c2469d2fe66019a28e5614f6814376d3dcb
+SHA512: 90afaabca9e7902cfa93c8e28989fe0704001b3dcb51b632decb38be390404c9e49a2c6152e9e00f8fc6d21eb924952bb4b7c67daff9496c81072400099a9e62
+Homepage: https://selinuxproject.org
+Description: Common files for SELinux policy management libraries
+ This package provides the common files used by the shared libraries
+ for SELinux policy management.
+ .
+ Security-enhanced Linux is a patch of the Linux kernel and a
+ number of utilities with enhanced security functionality designed to
+ add mandatory access controls to Linux.  The Security-enhanced Linux
+ kernel contains new architectural components originally developed to
+ improve the security of the Flask operating system. These
+ architectural components provide general support for the enforcement
+ of many kinds of mandatory access control policies, including those
+ based on the concepts of Type Enforcement, Role-based Access
+ Control, and Multi-level Security.
+
+Package: libsemanage2
+Architecture: amd64
+Version: 3.8.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libsemanage
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Installed-Size: 313
+Depends: libsemanage-common (>= 3.8.1-1), libaudit1 (>= 1:2.2.1), libbz2-1.0, libc6 (>= 2.38), libselinux1 (>= 3.8.1), libsepol2 (>= 3.8.1)
+Filename: pool/main/libsemanage2_3.8.1-1_amd64.deb
+Size: 95284
+MD5sum: bd188a7d6b4067f02d8b916431c7d16e
+SHA1: 0ebc529eca4b503084ccb1ccf25e95b5c718d42c
+SHA256: f97da7505d17ad3bdd8fc56302256df7e158e5e0d8b02cb766654199cbc406a9
+SHA512: daffd3059e3647410bfe1a75cc138916c82291c2dc1e20dd7101014d9401c65b2d528e674f2d67e847d96eecb896303208073a3ac6bcaf79c7900fd4d1798cfd
+Homepage: https://selinuxproject.org
+Description: SELinux policy management library
+ This package provides the shared libraries for SELinux policy management.
+ It uses libsepol for binary policy manipulation and libselinux for
+ interacting with the SELinux system.  It also exec's helper programs
+ for loading policy and for checking whether the file_contexts
+ configuration is valid (load_policy and setfiles from
+ policycoreutils) presently, although this may change at least for the
+ bootstrapping case
+ .
+ Security-enhanced Linux is a patch of the Linux kernel and a
+ number of utilities with enhanced security functionality designed to
+ add mandatory access controls to Linux.  The Security-enhanced Linux
+ kernel contains new architectural components originally developed to
+ improve the security of the Flask operating system. These
+ architectural components provide general support for the enforcement
+ of many kinds of mandatory access control policies, including those
+ based on the concepts of Type Enforcement, Role-based Access
+ Control, and Multi-level Security.
+
+Package: libsepol2
+Architecture: amd64
+Version: 3.8.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libsepol
+Maintainer: Debian SELinux maintainers <selinux-devel@lists.alioth.debian.org>
+Installed-Size: 835
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libsepol2_3.8.1-1_amd64.deb
+Size: 295588
+MD5sum: ff21bab0f78f4fa6728a412fbfb9bbad
+SHA1: a4ec74f05fba7eb2f69b32cfd63e9ecdab8c51c5
+SHA256: 3595d2d3a6d24695e7953f4f00cdfe6974c9242d9a8dfee8998e77fbf7b2ba09
+SHA512: 1f90ce8550d1b6328174107ca903e51e3ce87ff70143bb832681bf7f930a37132ed7a358c20c2f13811507916bff9b2566d9901ec2105c807463c92eeed82d2e
+Homepage: https://selinuxproject.org
+Description: SELinux library for manipulating binary security policies
+ Security-enhanced Linux is a patch of the Linux kernel and a number
+ of utilities with enhanced security functionality designed to add
+ mandatory access controls to Linux.  The Security-enhanced Linux
+ kernel contains new architectural components originally developed to
+ improve the security of the Flask operating system. These
+ architectural components provide general support for the enforcement
+ of many kinds of mandatory access control policies, including those
+ based on the concepts of Type Enforcement®, Role-based Access
+ Control, and Multi-level Security.
+ .
+ libsepol provides an API for the manipulation of SELinux binary policies.
+ It is used by checkpolicy (the policy compiler) and similar tools, as well
+ as by programs like load_policy that need to perform specific transformations
+ on binary policies such as customizing policy boolean settings.
+
+Package: libslang2
+Architecture: amd64
+Version: 2.3.3-5+b2
+Built-Using: unicode-data (= 15.1.0-1)
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: slang2 (2.3.3-5)
+Maintainer: Alastair McKinstry <mckinstry@debian.org>
+Installed-Size: 2395
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libslang2_2.3.3-5+b2_amd64.deb
+Size: 549496
+MD5sum: 769716d4335732c16befbeb31942e293
+SHA1: a7096d1e5440a693d685a8e92407196c6356a4d5
+SHA256: 49b52a2cbe0f2257f4f7c68a0eaecd90962edabf08097611548b3ea4bd73292e
+SHA512: ae030ca1899b7ddaebc4959cb8ca5b1764f612071cf5558f9c92397d81ff74f1eb24100ac46814dd0dfa941a842643121d665cc09e3e845d6f628773f24c0382
+Homepage: http://www.jedsoft.org/slang/
+Description: S-Lang programming library - runtime version
+ S-Lang is a C programmer's library that includes routines for the rapid
+ development of sophisticated, user friendly, multi-platform applications.
+ .
+ This package contains only the shared library libslang.so.* and copyright
+ information. It is only necessary for programs that use this library (such
+ as jed and slrn). If you plan on doing development with S-Lang, you will
+ need the companion -dev package as well.
+
+Package: libsmartcols1
+Architecture: amd64
+Version: 2.41-5
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: util-linux
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Installed-Size: 377
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libsmartcols1_2.41-5_amd64.deb
+Size: 142692
+MD5sum: 9e4fd35089ee273d8a7d5ea61d829ae8
+SHA1: 7d770da5d5618391bd3e0d7faa03d1ece944a393
+SHA256: 22ac8bd618c11827e69d710da8b663e07777d3b09969bda0adb968c886e51a97
+SHA512: 83175fe4de6aa49cfd3db77909ec2f390dc038ba022229f4f11c7398172081ce0975d58c64722c5fd5bc20856a420d01a6f4d4a560e75ee8ed73dfc691e0c194
+Homepage: https://github.com/util-linux/util-linux
+Description: smart column output alignment library
+ This smart column output alignment library is used by fdisk utilities.
+
+Package: libssh2-1t64
+Architecture: amd64
+Version: 1.11.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libssh2
+Maintainer: Nicolas Mora <babelouest@debian.org>
+Installed-Size: 437
+Provides: libssh2-1 (= 1.11.1-1)
+Depends: libc6 (>= 2.25), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.1.4)
+Breaks: libssh2-1 (<< 1.11.1-1)
+Replaces: libssh2-1
+Filename: pool/main/libssh2-1t64_1.11.1-1_amd64.deb
+Size: 244608
+MD5sum: d4b36da8909e226c1829bf9c07aca38c
+SHA1: 976319bbd1e9b067c8abe5d8724606b8fb5738cb
+SHA256: 7cd32dd28148c672f156d1d4ae56d6129bf776980bc6abb4f27c5714c190b958
+SHA512: f1d93dd30b6f34a77a5a7e101f88db683727cddc0bb0f2c03163fe32fb0ea7402292639cea1442d4c75be1bcda05b7cb18ff086f0069c80ad9b50c36b6206b59
+Homepage: https://libssh2.org/
+Description: SSH2 client-side library
+ libssh2 is a client-side C library implementing the SSH2 protocol.
+ It supports regular terminal, SCP and SFTP (v1-v5) sessions;
+ port forwarding, X11 forwarding; password, key-based and
+ keyboard-interactive authentication.
+ .
+ This package contains the runtime library.
+
+Package: libssl3t64
+Architecture: amd64
+Version: 3.5.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openssl
+Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Installed-Size: 8081
+Provides: libssl3 (= 3.5.1-1)
+Depends: libc6 (>= 2.38), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), openssl-provider-legacy
+Breaks: libssl3 (<< 3.5.1-1), openssh-client (<< 1:9.4p1), openssh-server (<< 1:9.4p1), python3-m2crypto (<< 0.38.0-4)
+Replaces: libssl3
+Filename: pool/main/libssl3t64_3.5.1-1_amd64.deb
+Size: 2436580
+MD5sum: 96a67b2d446476b5f889c4d1ccd6794a
+SHA1: e0cb06ffbd11aa46c2391959cb5a238de6d121a9
+SHA256: 55deab9b51f8b0f419c2e1cdc3ec0de9a3625ed88ff6759106c99dadbd84e1ce
+SHA512: 547d3fbeb3abd6c98d472365515e20a92895f45e92b884e2fa3b8426f585e7979489c298008b1cf38f7a4a29978dca4769644bb356847812789b041bbbec6cc3
+Homepage: https://openssl-library.org
+Description: Secure Sockets Layer toolkit - shared libraries
+ This package is part of the OpenSSL project's implementation of the SSL
+ and TLS cryptographic protocols for secure communication over the
+ Internet.
+ .
+ It provides the libssl and libcrypto shared libraries.
+
+Package: libsystemd-shared
+Architecture: amd64
+Version: 257.8-1~deb13u2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: systemd
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 6812
+Depends: libacl1 (>= 2.2.23), libaudit1 (>= 1:2.2.1), libblkid1 (>= 2.30.2), libc6 (>= 2.39), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.4.0), libmount1 (>= 2.30), libpam0g (>= 0.99.7.1), libseccomp2 (>= 2.4.1), libselinux1 (>= 3.1~), libssl3t64 (>= 3.4.0)
+Recommends: libkmod2, libzstd1
+Suggests: libarchive13t64, libbpf1, libcryptsetup12, libdw1t64, libelf1t64, libfido2-1, libgcrypt20, libidn2-0, libip4tc2, liblz4-1, liblzma5, libp11-kit0, libpcre2-8-0, libpwquality1, libqrencode4, libtss2-rc0t64
+Filename: pool/main/libsystemd-shared_257.8-1~deb13u2_amd64.deb
+Size: 2151368
+MD5sum: 1f528a80d8e3ffbdc7272be649313ef2
+SHA1: 2a93b137197ac5175798d8d66f1d915ae368acec
+SHA256: 11730fa5a7b9c9afb5f146ec626a89dd5bd4f66ca4d71c93a645fe760e448166
+SHA512: 423dc6df5ab234653e8c2705b851bc7a316d997bedbb557b8b065442639e53114fd52eae15d99b3465c07bd9ed2ebdf3cf4a51e5bfa0364aa25787167c3ca43e
+Homepage: https://systemd.io
+Description: systemd shared private library
+ This internal shared library provides common code used by various systemd
+ components. It is supposed to decrease memory and disk footprint.
+ The shared library is not meant for public use and is not API or ABI stable.
+
+Package: libsystemd0
+Architecture: amd64
+Version: 257.8-1~deb13u2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: systemd
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 1222
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10)
+Recommends: libzstd1
+Suggests: libgcrypt20, liblz4-1, liblzma5
+Filename: pool/main/libsystemd0_257.8-1~deb13u2_amd64.deb
+Size: 453736
+MD5sum: daeaa457fed91824231ab0a3d091be48
+SHA1: ee32845ad6225daf2ff46ff9a81694e39aeda7a7
+SHA256: 9ba2e8a264858399f2b8b51440202eb081b23772a056457a1e357f95c1a0943c
+SHA512: b61d75de8943030f85420ece2e4e1dade1715df60811bdca414eae14dae2b120d5d13cf5c059330c665d459a039acdf2686ca27759c171545304a4e512bc8926
+Homepage: https://systemd.io
+Description: systemd utility library
+ This library provides APIs to interface with various system components such as
+ the system journal, the system service manager, D-Bus and more.
+
+Package: libtasn1-6
+Architecture: amd64
+Version: 4.20.0-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
+Installed-Size: 122
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libtasn1-6_4.20.0-2_amd64.deb
+Size: 49880
+MD5sum: f4c20235c3e103f9b5decf72566e097d
+SHA1: 95c13b719f566b4bf35665bf6e97e38f6c76aac2
+SHA256: 296509910b09cfa62608818bd55423bbd27c0542d8176d612afe03521882e830
+SHA512: 5d8310517b0976f1a4769e8607dd0887ad6a1a835a8b9acda1daba4074781c7f4aa2d4f3973ba39f5e085cc48563d10f345f54e480cec3ec15b63df6551ce3b9
+Homepage: https://www.gnu.org/software/libtasn1/
+Description: Manage ASN.1 structures (runtime)
+ Manage ASN1 (Abstract Syntax Notation One) structures.
+ The main features of this library are:
+   * on-line ASN1 structure management that doesn't require any C code
+     file generation.
+   * off-line ASN1 structure management with C code file generation
+     containing an array.
+   * DER (Distinguish Encoding Rules) encoding
+   * no limits for INTEGER and ENUMERATED values
+ .
+ This package contains runtime libraries.
+
+Package: libtext-charwidth-perl
+Architecture: amd64
+Version: 0.04-11+b4
+Multi-Arch: same
+Priority: required
+Section: perl
+Source: libtext-charwidth-perl (0.04-11)
+Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
+Installed-Size: 42
+Depends: libc6 (>= 2.4), perl-base (>= 5.40.0-6), perlapi-5.40.0
+Filename: pool/main/libtext-charwidth-perl_0.04-11+b4_amd64.deb
+Size: 9476
+MD5sum: 646e425e08efc5adaf3d34ba44412f75
+SHA1: fd53cdac1915e15c3bf6ce9d36daa948e455bf10
+SHA256: 3a1d44df306e0252e8a16df07eba457bc9f2ef736ee890a1c35ffdfd548eafa0
+SHA512: 1232e0e5905337d638aa11b33890b498b16acacd499fcd89e271df40079db07c1167d376ef7a3cb009cc9b84d27c5a623a8203306107a539e442dcfa274c2caa
+Homepage: https://metacpan.org/release/Text-CharWidth
+Description: get display widths of characters on the terminal
+ Text::CharWidth permits one to get the display widths of characters
+ and strings on the terminal, using wcwidth() and wcswidth() from libc.
+ .
+ It provides mbwidth(), mbswidth(), and mblen().
+
+Package: libtext-wrapi18n-perl
+Architecture: all
+Version: 0.06-10
+Priority: required
+Section: perl
+Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
+Installed-Size: 26
+Depends: libtext-charwidth-perl
+Filename: pool/main/libtext-wrapi18n-perl_0.06-10_all.deb
+Size: 8808
+MD5sum: b57a11d040f8e9055f8f2e83ed3dd70b
+SHA1: f442e53233cb43d7c9d108051d76a73cfd48e473
+SHA256: 17f98c7c09af8ac3bdbfd5a5dad32f3f51c71b02cdfc411366f49092a395de85
+SHA512: 0a554401cff25893504699c927f9bcd19929fdfd3837f4d7569c3cd18bd2bd21949435f9ef5466b5a7b7d77f004b22f00e1fc559084a60822faa293d93212792
+Homepage: https://metacpan.org/release/Text-WrapI18N
+Description: internationalized substitute of Text::Wrap
+ The Text::WrapI18N module is a substitution for Text::Wrap, supporting
+ multibyte characters such as UTF-8, EUC-JP, and GB2312, fullwidth characters
+ such as east Asian characters, combining characters such as diacritical marks
+ and Thai, and languages which don't use whitespaces between words such as
+ Chinese and Japanese.
+ .
+ It provides wrap().
+
+Package: libtextwrap1
+Architecture: amd64
+Version: 0.1-17+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libtextwrap (0.1-17)
+Maintainer: Debian QA Group <packages@qa.debian.org>
+Installed-Size: 33
+Depends: libc6 (>= 2.4)
+Filename: pool/main/libtextwrap1_0.1-17+b1_amd64.deb
+Size: 9928
+MD5sum: 328a6985f0a7b125d63f5e79593aecd5
+SHA1: 2e27b2f227434364088bfd4a080d01934cfda821
+SHA256: a902510dbb9fe53f035f86cd02b9869aa48b9a8733cae541166e9f40d819e6fe
+SHA512: 7277c2b482dd9792e8ccb76e329caef9ef9e37f2bf20c6c561ff49b48e9705cbe4b4067343d180f3816f6952c1e4a828d48683d9bd55f979b038513c1ecbf64e
+Homepage: http://libtextwrap.sourceforge.net/
+Description: text-wrapping library with i18n - runtime
+ Text-wrapping (or line-folding) library for displaying a string on
+ the terminal.  This supports i18n (internationalization), i.e,
+ automatic locale-encoding detection, multibyte encoding (such as
+ UTF-8, EUC-JP, and so on), fullwidth characters (occupying two
+ columns per one character, like CJK Ideogram), combining characters
+ (occupying zero columns per one character, like Thai and diacritical
+ marks), and languages which do not use whitespaces between words
+ (like Chinese and Japanese).
+
+Package: libtinfo6
+Architecture: amd64
+Version: 6.5+20250216-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: ncurses
+Maintainer: Ncurses Maintainers <ncurses@packages.debian.org>
+Installed-Size: 569
+Depends: libc6 (>= 2.34)
+Breaks: tmux (<< 3.3a-4)
+Filename: pool/main/libtinfo6_6.5+20250216-2_amd64.deb
+Size: 348380
+MD5sum: 29b1dca7fda2ed82e943e059bea53fec
+SHA1: 71f2f41f5570ca3482ffb5db97b34f46c6f42b65
+SHA256: 8b9f6a7983e9418564e48a627518de4c03917b56efe68d7f3e93bd8fffa1cc10
+SHA512: 53597edeb8053e169f0aec20a36310156f5fa903105abb23016ee91980bf1889f5d159d976b1d57a354a33186726c2014d2307928c38f4246310de9b604d53bb
+Homepage: https://invisible-island.net/ncurses/
+Description: shared low-level terminfo library for terminal handling
+ The ncurses library routines are a terminal-independent method of
+ updating character screens with reasonable optimization.
+ .
+ This package contains the shared low-level terminfo library.
+
+Package: libunistring5
+Architecture: amd64
+Version: 1.3-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libunistring
+Maintainer: Jörg Frings-Fürst <debian@jff.email>
+Installed-Size: 2092
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libunistring5_1.3-2_amd64.deb
+Size: 476768
+MD5sum: 954d362e7a674be8969e0c223782de72
+SHA1: 49e3032a7bb85c144d013d237eb8022e499a640c
+SHA256: 6dd3490bef06ea1096f32d10766b7e016cf579bfae8451d1b7df15ce05b8aa46
+SHA512: a35e4b4cd06c5ad954d3f259add24c4056364b740cc4152f90d89395a20c050e496ff4b38dd6ff9a054d1320965d2e267008fd330016e4ac401004a622d1b13f
+Homepage: https://www.gnu.org/software/libunistring/
+Description: Unicode string library for C
+ The 'libunistring' library implements Unicode strings (in the UTF-8,
+ UTF-16, and UTF-32 encodings), together with functions for Unicode
+ characters (character names, classifications, properties) and
+ functions for string processing (formatted output, width, word
+ breaks, line breaks, normalization, case folding, regular
+ expressions).
+ .
+ This package contains the shared library.
+
+Package: libxml2
+Architecture: amd64
+Version: 2.12.7+dfsg+really2.9.14-2.1+deb13u1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
+Installed-Size: 1915
+Depends: libc6 (>= 2.38), liblzma5 (>= 5.1.1alpha+20120614), zlib1g (>= 1:1.2.3.3)
+Conflicts: w3c-dtd-xhtml
+Filename: pool/main/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u1_amd64.deb
+Size: 698060
+MD5sum: b60f50633c8c325f37184913046a938a
+SHA1: c132d2a2f4d804158ef75c9905de00e2f4a9d8c0
+SHA256: b4743a0fd8e86379ec2bdfb6b97b99fb1c92a925e538920052316814470e99f8
+SHA512: d4c087a72d9652bac129a096c61bb5eccb27d20d870f6538efb4625c84473316c0980417e865f8241dc4cd6193f6aadfbf10b1a1d5106ef64853394c3d10ad21
+Homepage: http://xmlsoft.org
+Description: GNOME XML library
+ XML is a metalanguage to let you design your own markup language.
+ A regular markup language defines a way to describe information in
+ a certain class of documents (eg HTML). XML lets you define your
+ own customized markup languages for many classes of document. It
+ can do this because it's written in SGML, the international standard
+ metalanguage for markup languages.
+ .
+ This package provides a library providing an extensive API to handle
+ such XML data files.
+
+Package: libzstd1
+Architecture: amd64
+Version: 1.5.7+dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libzstd
+Maintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>
+Installed-Size: 847
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libzstd1_1.5.7+dfsg-1_amd64.deb
+Size: 303836
+MD5sum: c004a22e17fc379e9bc602764f20cc8a
+SHA1: 96dbb7ea8dced3367f661f31964693f4919c0f9a
+SHA256: 2f6a2aeacfc925eba8b00ac9139bc4bfccf8cacb09eb93de067074b26948eef9
+SHA512: 1f211445c1aa3a8e9dad19369bfcc3959a50720e386f53b49104a8fe9ff3aaa3a7ee44cce84f426178819f009e368ff0dff44fd79ef7f645a88449c8400a0d88
+Homepage: https://github.com/facebook/zstd
+Description: fast lossless compression algorithm
+ Zstd, short for Zstandard, is a fast lossless compression algorithm, targeting
+ real-time compression scenarios at zlib-level compression ratio.
+ .
+ This package contains the shared library.
+
+Package: login.defs
+Architecture: all
+Version: 1:4.17.4-2
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: shadow
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Installed-Size: 214
+Replaces: login (<< 1:4.16.0-2~)
+Filename: pool/main/login.defs_1%3a4.17.4-2_all.deb
+Size: 186124
+MD5sum: b6eb2480a7da34d774e68f6223f275ac
+SHA1: d9b0f1f20373b50fc6a022c45956c9abfbc3ec49
+SHA256: b4bbb8242cbf5588de7aafeb9d578a3dee1db2891f444ab454fd30bd80ccf2b4
+SHA512: 7649b2aa66065a2db9ad0ac608aebc422fcf287510a880292c237d3ebd88d50038f4a2ac032f1b9a6d2a2778d710599d975a4587774199f7282b2cfbb13193a8
+Homepage: https://github.com/shadow-maint/shadow
+Description: system user management configuration
+ This package provides the login.defs configuration file,
+ used by otherwise unrelated tools managing system users.
+
+Package: logrotate
+Architecture: amd64
+Version: 3.22.0-1
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Maintainer: Christian Göttsche <cgzones@googlemail.com>
+Installed-Size: 151
+Depends: cron | anacron | cron-daemon | systemd-sysv, libacl1 (>= 2.2.23), libc6 (>= 2.38), libpopt0 (>= 1.14), libselinux1 (>= 3.1~)
+Suggests: bsd-mailx | mailx
+Filename: pool/main/logrotate_3.22.0-1_amd64.deb
+Size: 61956
+MD5sum: 8e0bf30ef1413fabdac9b25292c7f831
+SHA1: aacc30b0aa50be3e4e910a5c6c97fc8319bb8d06
+SHA256: 6acd9410fb2f2c9b439e7ee83c7095140e56e343ce7bc90d31fd95bf23f296b7
+SHA512: 4160243af0d48ae186735fb252230e92472d26176215c7b57213a6f083acad8f7430f8338500c2463eec6ea22429d906e0f9ca7dc283c7c0853854a75daed30c
+Homepage: https://github.com/logrotate/logrotate
+Description: Log rotation utility
+ The logrotate utility is designed to simplify the administration of
+ log files on a system which generates a lot of log files.  Logrotate
+ allows for the automatic rotation compression, removal and mailing of
+ log files.  Logrotate can be set to handle a log file daily, weekly,
+ monthly or when the log file gets to a certain size.  Normally, logrotate
+ runs as a daily cron job.
+
+Package: mount
+Architecture: amd64
+Version: 2.41-5
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: util-linux
+Maintainer: Chris Hofstaedtler <zeha@debian.org>
+Installed-Size: 496
+Pre-Depends: libblkid1 (= 2.41-5), libc6 (>= 2.38), libmount1 (= 2.41-5), libselinux1 (>= 3.1~), libsmartcols1 (= 2.41-5)
+Suggests: nfs-common
+Filename: pool/main/mount_2.41-5_amd64.deb
+Size: 162040
+MD5sum: 433f0a11367c86bf0b8d41337227cdbe
+SHA1: 7b6699cddac83b36088d96cdbce795341ec9f79d
+SHA256: 2ca8aceb0e76d50d8d8415e718cd9f1f8c17358bbbe9c5622177e6965439c256
+SHA512: 9b6e8d66882ab75e5c3a48ecbbcf408f403a6eaafc2d9060a20faf78a297d37bf8c02fa5304d7b032b5a1a87db37667cc7a1ccaa20d88bd06c9e9b12895bc4c0
+Homepage: https://github.com/util-linux/util-linux
+Description: tools for mounting and manipulating filesystems
+ This package provides the mount(8), umount(8), swapon(8),
+ swapoff(8), and losetup(8) commands.
+
+Package: openssl-provider-legacy
+Architecture: amd64
+Version: 3.5.1-1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: openssl
+Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Installed-Size: 414
+Depends: libc6 (>= 2.14), libssl3t64 (>= 3.0.3)
+Breaks: libssl3 (<< 3.3.1-5), libssl3t64 (<< 3.3.1-5)
+Replaces: libssl3 (<< 3.3.1-5), libssl3t64 (<< 3.3.1-5)
+Filename: pool/main/openssl-provider-legacy_3.5.1-1_amd64.deb
+Size: 307288
+MD5sum: 266edd9a9bd159d7dc7e6f28f1812a96
+SHA1: 564c0abbea1fea6422ae38d4125e764305b9a33c
+SHA256: c7c96877213071f6eb1f9978f37ca2ba291abd1a6d4268dd3b90faa7fab750ae
+SHA512: b35d6cb6430cf759463d64a1ae1959884581118a28ec9b645ef038024093123f5aea09a25fef58f7e9291e3277180df3c3f0e78da0e8cc06777eafdce7337eef
+Homepage: https://openssl-library.org
+Description: Secure Sockets Layer toolkit - cryptographic utility
+ This package is part of the OpenSSL project's implementation of the SSL
+ and TLS cryptographic protocols for secure communication over the
+ Internet.
+ .
+ This package contains the legacy provider. The OpenSSL legacy provider
+ supplies OpenSSL implementations of algorithms that have been deemed legacy.
+ Such algorithms have commonly fallen out of use, have been deemed insecure by
+ the cryptography community, or something similar.
+ For details see OSSL_PROVIDER-legacy man page.
+
+Package: passwd
+Architecture: amd64
+Version: 1:4.17.4-2
+Multi-Arch: foreign
+Priority: required
+Section: admin
+Source: shadow
+Maintainer: Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>
+Installed-Size: 4758
+Depends: base-passwd (>= 3.6.4), libpam-modules, login.defs, libacl1 (>= 2.2.23), libattr1 (>= 1:2.4.44), libaudit1 (>= 1:2.2.1), libbsd0 (>= 0.11.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libpam0g (>= 0.99.7.1), libselinux1 (>= 3.1~), libsemanage2 (>= 2.0.32)
+Recommends: sensible-utils
+Replaces: login (<< 1:4.16.0-2~)
+Filename: pool/main/passwd_1%3a4.17.4-2_amd64.deb
+Size: 1228860
+MD5sum: cfb91ab621da2c62be2037755574af9b
+SHA1: 0e040dd70f063e7f5d87cf635a5d27bbf30cb772
+SHA256: c5eaef41c6947d2888fa3462f787a7e02158b997bd0119154283f425ba57b8b8
+SHA512: 779c6b49f372f0deafb7afbd7246e9b572355bafbf0d0327e682ea58990fc83cc69de2e150243bbbf5e5f57ef112f7ca30535acb941724613dafde030c646e23
+Homepage: https://github.com/shadow-maint/shadow
+Description: change and administer password and group data
+ This package includes passwd, chsh, chfn, and many other programs to
+ maintain password and group data.
+ .
+ Shadow passwords are supported.  See /usr/share/doc/passwd/README.Debian
+
+Package: perl-base
+Architecture: amd64
+Version: 5.40.1-6
+Priority: required
+Essential: yes
+Section: perl
+Source: perl
+Maintainer: Niko Tyni <ntyni@debian.org>
+Installed-Size: 7811
+Provides: libfile-path-perl (= 2.18), libfile-temp-perl (= 0.2311), libio-socket-ip-perl (= 0.42), libscalar-list-utils-perl (= 1:1.63), libsocket-perl (= 2.038), libxsloader-perl (= 0.32), perlapi-5.40.0, perlapi-5.40.1
+Pre-Depends: libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0)
+Suggests: perl, sensible-utils
+Conflicts: defoma (<< 0.11.12), doc-base (<< 0.10.3), mono-gac (<< 2.10.8.1-3), safe-rm (<< 0.8), update-inetd (<< 4.41)
+Breaks: amanda-common (<< 1:3.3.9-2), backuppc (<< 4.4.0-7~), bucardo (<< 5.5.0-1.1), debconf (<< 1.5.61), dh-haskell (<< 0.3), duck (<< 0.14.1), intltool (<< 0.51.0-4), kio-perldoc (<< 20.04.1-1), latexml (<< 0.8.4-2), libdevel-mat-dumper-perl (<< 0.42-3), libencode-arabic-perl (<< 14.2-2), libexception-class-perl (<< 1.42), libfile-path-perl (<< 2.18), libfile-spec-perl (<< 3.9100), libfile-temp-perl (<< 0.2311), libgnupg-interface-perl (<< 1.02-4), libio-socket-ip-perl (<< 0.42), liblexical-failure-perl (<< 0.001000), libmp3-tag-perl (<< 1.13-1.2), libnumber-format-perl (<< 1.76), libsbuild-perl (<< 0.67.0-1), libscalar-list-utils-perl (<< 1:1.63), libsocket-perl (<< 2.038), libur-perl (<< 0.470+ds-3), libxsloader-perl (<< 0.32), mailagent (<< 1:3.1-81-2), perl (<< 5.40.1~), perl-modules (<< 5.40.1~), pod2pdf (<< 0.42-5.1), slic3r (<< 1.2.9+dfsg-6.1), slic3r-prusa (<< 1.37.0+dfsg-1.1), texinfo (<< 6.1.0.dfsg.1-8)
+Replaces: libfile-path-perl (<< 2.18), libfile-temp-perl (<< 0.2311), libio-socket-ip-perl (<< 0.42), libscalar-list-utils-perl (<< 1:1.63), libsocket-perl (<< 2.038), libxsloader-perl (<< 0.32), perl (<< 5.10.1-12), perl-modules (<< 5.20.1-3)
+Filename: pool/main/perl-base_5.40.1-6_amd64.deb
+Size: 1665744
+MD5sum: 7b6368cab00c867c1f1978a2717abc78
+SHA1: 170febe68b6846ec3f9341fd618179c79d4f7804
+SHA256: 94f1060613a666dc569026a8344bee202ba3b29ec124dc6ef30bfc72e735c78b
+SHA512: eb0ae9655117652a1d1128f5179184247576b9f07027bbc78364796e8dbbe6b5e052c5a3217539fdb58acded6c5ae52096b727c44e190b8d68b928f799ded83e
+Homepage: https://dev.perl.org/perl5/
+Description: minimal Perl system
+ Perl is a scripting language used in many system scripts and utilities.
+ .
+ This package provides a Perl interpreter and the small subset of the
+ standard run-time library required to perform basic tasks. For a full
+ Perl installation, install "perl" (and its dependencies, "perl-modules-5.40"
+ and "perl-doc").
+
+Package: procps
+Architecture: amd64
+Version: 2:4.0.4-9
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Maintainer: Craig Small <csmall@debian.org>
+Installed-Size: 2395
+Provides: watch
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libproc2-0 (>= 2:4.0.4), libsystemd0 (>= 254), libtinfo6 (>= 6), init-system-helpers (>= 1.29~)
+Recommends: psmisc, linux-sysctl-defaults
+Breaks: manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2)
+Replaces: manpages-de (<< 4.9.1-2), manpages-fr (<< 4.9.1-2), manpages-fr-extra (<< 20151231+nmu1), manpages-pl (<< 1:4.9.1-2)
+Filename: pool/main/procps_2%3a4.0.4-9_amd64.deb
+Size: 882088
+MD5sum: 7171002cf30cd38ddcd985332786d2e2
+SHA1: cdbd731553617765ebc9c3caecd0d8b730c692f6
+SHA256: 4db90bb6776772fc52585d6b1fbfc52ec2a85480e1b4363b743fbb2ffa2a5375
+SHA512: f2379746a61b5cb18315bbd2228f760bc2a885947f9e62ed10b75a236a989856514854d15ea15ead572b2c29830aab3b7599135b194e850ef0922e0ce5acf11d
+Homepage: https://gitlab.com/procps-ng/procps
+Description: /proc file system utilities
+ This package provides command line and full screen utilities for browsing
+ procfs, a "pseudo" file system dynamically generated by the kernel to
+ provide information about the status of entries in its process table
+ (such as whether the process is running, stopped, or a "zombie").
+ .
+ It contains free, kill, pkill, pgrep, pmap, ps, pwdx, skill, slabtop,
+ snice, sysctl, tload, top, uptime, vmstat, w, and watch.
+
+Package: readline-common
+Architecture: all
+Version: 8.2-6
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: readline
+Maintainer: Matthias Klose <doko@debian.org>
+Installed-Size: 89
+Suggests: readline-doc
+Conflicts: libreadline-common, libreadline5 (<< 5.0-11)
+Replaces: libreadline-common, libreadline4 (<< 4.3-16), libreadline5 (<< 5.0-11)
+Filename: pool/main/readline-common_8.2-6_all.deb
+Size: 69360
+MD5sum: 699adc544b8b12ad493f3b410ad4e4af
+SHA1: 0167929bc1df456a6491de90b1f861fb0b6a4e89
+SHA256: f77e8aa0bf0de618f11cb0b21658a4ed60f177d63b3cf26d7fc3706b6d0eaaa9
+SHA512: 108b7c792a22a95734804b1f2ba4893463fb8353da03ced2480d0a255ef0a9af1ff2378921eb7e0f677a1c9ac7b3842d7bd4f9ef95153ba1478c8d4f296ba6e6
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+Description: GNU readline and history libraries, common files
+ The GNU readline library aids in the consistency of user interface
+ across discrete programs that need to provide a command line
+ interface.
+ .
+ The GNU history library provides a consistent user interface for
+ recalling lines of previously typed input.
+
+Package: sensible-utils
+Architecture: all
+Version: 0.0.25
+Multi-Arch: foreign
+Priority: required
+Section: utils
+Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Installed-Size: 63
+Filename: pool/main/sensible-utils_0.0.25_all.deb
+Size: 24992
+MD5sum: 1bc74983fca8bf2f6df6f871bca29d13
+SHA1: 5eb1f900f46b7787fee2082e3bcb32ed09ccaba6
+SHA256: 873a9b73c3478cc3148cdbf5cc2084949a0a8e4fa16131d1cbc895d2f1f3470e
+SHA512: fbfbf1bd021ba485dfadb11f1c7289be77cb001e3956120cbbeb5d89ee78f0e5720c7c8f1d6d604ea0363b2f1857cefd505684a513f86069bf2e88a3855c1b20
+Description: Utilities for sensible alternative selection
+ This package provides a number of small utilities which are used
+ by programs to sensibly select and spawn an appropriate browser,
+ editor, pager, or terminal emulator.
+ .
+ The specific utilities included are: sensible-browser sensible-editor
+ sensible-pager sensible-terminal
+
+Package: systemd-standalone-sysusers
+Architecture: amd64
+Version: 257.8-1~deb13u2
+Priority: optional
+Section: admin
+Source: systemd
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 335
+Provides: systemd-sysusers (= 257.8-1~deb13u2)
+Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.4.0), libselinux1 (>= 3.1~)
+Suggests: libcryptsetup12, libidn2-0, libtss2-rc0t64
+Conflicts: systemd (<< 249.3-3), systemd-sysusers
+Replaces: systemd (<< 249.3-3), systemd-sysusers
+Filename: pool/main/systemd-standalone-sysusers_257.8-1~deb13u2_amd64.deb
+Size: 170512
+MD5sum: 7753e72bc61ce262233c2f1f15067ffd
+SHA1: 38dbdfd276eee0133c1296a3e7eaed5c2a16ba37
+SHA256: f509ead8ac4a2f17a5448ebc85a447418ad9e95af0902e345f67306ed74be489
+SHA512: 6785f2c85afe4e21b75848479691d4cd7732891cf2cbfadb1cf095b9bab753513815eccac7676962abde6df25458e0ebaf97ff5353b091b23d49b1136fc963c8
+Homepage: https://systemd.io
+Description: standalone sysusers binary for use in non-systemd systems
+ Standalone sysusers binary with minimal dependencies.
+ This package conflicts with the main systemd package and is meant for use in
+ non-systemd systems.
+
+Package: systemd-sysv
+Architecture: amd64
+Version: 257.8-1~deb13u2
+Multi-Arch: foreign
+Priority: important
+Protected: yes
+Section: admin
+Source: systemd
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 96
+Pre-Depends: systemd
+Depends: systemd (= 257.8-1~deb13u2)
+Recommends: libpam-systemd, libnss-systemd
+Conflicts: bfh-container (<< 20211009-22~), file-rc, initscripts, insserv, molly-guard (<< 0.8.2~), orphan-sysvinit-scripts, progress-linux-container (<< 20221002-11~), startpar, systemd-shim, sysv-rc, sysvinit-core
+Replaces: sysvinit-core
+Filename: pool/main/systemd-sysv_257.8-1~deb13u2_amd64.deb
+Size: 64540
+MD5sum: de08ab1e4bd61fb7607ad818dca69d18
+SHA1: 53546870545b6f2087c9b913a891b3eff706215e
+SHA256: f908a59511b10ffa4004624985c4f28dfbbc34af8e4e1e71f537268274541f92
+SHA512: 9e5ea38b71a0f9958a7f5e07f925a50d2e88122be0117094f7ea9b07aa5a09fc71e33387c874b9cece2d6a5fdba967b7bf0386e40dfa39c6a0456398c9f3fe39
+Homepage: https://systemd.io
+Description: system and service manager - SysV compatibility symlinks
+ This package provides manual pages and compatibility symlinks needed for
+ systemd to replace sysvinit.
+ .
+ Installing systemd-sysv will overwrite /sbin/init with a symlink to systemd.
+
+Package: systemd
+Architecture: amd64
+Version: 257.8-1~deb13u2
+Multi-Arch: foreign
+Priority: important
+Section: admin
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 9946
+Provides: systemd-sysusers (= 257.8-1~deb13u2), systemd-tmpfiles (= 257.8-1~deb13u2)
+Pre-Depends: libc6 (>= 2.38), libsystemd-shared (= 257.8-1~deb13u2)
+Depends: libacl1 (>= 2.2.23), libapparmor1 (>= 2.13), libc6 (>= 2.41), libmount1 (>= 2.30), libpam0g (>= 0.99.7.1), libseccomp2 (>= 2.3.1), libselinux1 (>= 3.1~), libssl3t64 (>= 3.4.0), libsystemd0 (= 257.8-1~deb13u2), mount
+Recommends: default-dbus-system-bus | dbus-system-bus, linux-sysctl-defaults, systemd-timesyncd | time-daemon, systemd-cryptsetup
+Suggests: systemd-container, systemd-homed, systemd-userdbd, systemd-boot, systemd-resolved, systemd-repart, libtss2-tcti-device0, polkitd
+Conflicts: consolekit, libpam-ck-connector, opensysusers (<< 0.7.3-4.1~), systemd-shim
+Breaks: dracut-core (<< 102-2~), less (<< 563), sicherboot (<< 0.1.6)
+Filename: pool/main/systemd_257.8-1~deb13u2_amd64.deb
+Size: 3098692
+MD5sum: 861ea66e7b42f948bbe0a99b8d563ffa
+SHA1: a1b00921c55dc2355cd7db54000026c55a40e4d3
+SHA256: 7b3c5da62f37e75deb15517c390e2a76e8282e31ea539bc7f0e5e51faf94d0ff
+SHA512: 634d47198f5975d96246d78ecfe3990e9872f82dd91772e275e49cd810725c2c87290941510f463afe47bc5ba2ec9ede365f7b67766d7fdd7b82e7efa2e8ce5b
+Homepage: https://systemd.io
+Description: system and service manager
+ systemd is a system and service manager for Linux. It provides aggressive
+ parallelization capabilities, uses socket and D-Bus activation for starting
+ services, offers on-demand starting of daemons, keeps track of processes using
+ Linux control groups, maintains mount and automount points and implements an
+ elaborate transactional dependency-based service control logic.
+ .
+ Installing the systemd package will not switch your init system unless you
+ boot with init=/lib/systemd/systemd or install systemd-sysv in addition.
+
+Package: tar
+Architecture: amd64
+Version: 1.35+dfsg-3.1
+Multi-Arch: foreign
+Priority: required
+Essential: yes
+Section: utils
+Maintainer: Janos Lenart <ocsi@debian.org>
+Installed-Size: 3085
+Pre-Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), libselinux1 (>= 3.1~)
+Suggests: bzip2, ncompress, xz-utils, tar-scripts, tar-doc
+Conflicts: cpio (<= 2.4.2-38)
+Breaks: dpkg-dev (<< 1.14.26)
+Replaces: cpio (<< 2.4.2-39)
+Filename: pool/main/tar_1.35+dfsg-3.1_amd64.deb
+Size: 814968
+MD5sum: 31ebc19d9c4c1c57b1f337f3618588a9
+SHA1: 24a3a22da8a3c894ae31e2e72538d2d3d28e7790
+SHA256: 214c02e1aa291076a3147b8a4c4cae02fadf4c67df629186e3e313726faef1de
+SHA512: a11027aacc71b99b909c96ba334c4ea7386f99b3fdc3738bb11abb278826ac02237f4bb3eb147d8c21e12645415d4d34e16858662240cd15d7442e4d23e44e03
+Homepage: https://www.gnu.org/software/tar/
+Description: GNU version of the tar archiving utility
+ Tar is a program for packaging a set of files as a single archive in tar
+ format.  The function it performs is conceptually similar to cpio, and to
+ things like PKZIP in the DOS world.  It is heavily used by the Debian package
+ management system, and is useful for performing system backups and exchanging
+ sets of files with others.
+
+Package: ucf
+Architecture: all
+Version: 3.0052
+Multi-Arch: foreign
+Priority: standard
+Section: utils
+Maintainer: Mark Hindley <leepen@debian.org>
+Installed-Size: 148
+Depends: debconf (>= 0.5) | debconf-2.0, libtext-wrapi18n-perl, procps, sensible-utils
+Filename: pool/main/ucf_3.0052_all.deb
+Size: 43296
+MD5sum: 8d0a4645c9d089fbe2cb5fd9c6d8e14c
+SHA1: 3655146d2b430eabab297c7149114650353d2a54
+SHA256: ab5a6d5a621ad07034ce29d0c2587e6e267ecd2975458b2c8a7d0ada77dcb95b
+SHA512: c180172ed4c03bd65a0e0e81ac2a9273f02f0a304dc182655dde9285e92fceb36929f9273e02ee7c003d2918486f225a8ce329112545f46a2f7c73ad70513c08
+Description: Update Configuration File(s): preserve user changes to config files
+ Debian policy mandates that user changes to configuration files must be
+ preserved during package upgrades. The easy way to achieve this behavior
+ is to make the configuration file a 'conffile', in which case dpkg
+ handles the file specially during upgrades, prompting the user as
+ needed.
+ .
+ This is appropriate only if it is possible to distribute a default
+ version that will work for most installations, although some system
+ administrators may choose to modify it. This implies that the
+ default version will be part of the package distribution, and must
+ not be modified by the maintainer scripts during installation (or at
+ any other time).
+ .
+ This script attempts to provide conffile-like handling for files that
+ may not be labelled conffiles, and are not shipped in a Debian package,
+ but handled by the postinst instead. This script allows one to
+ maintain files in /etc, preserving user changes and in general
+ offering the same facilities while upgrading that dpkg normally
+ provides for 'conffiles'.
+ .
+ Additionally, this script provides facilities for transitioning a
+ file that had not been provided with conffile-like protection to come
+ under this schema, and attempts to minimize questions asked at
+ installation time. Indeed, the transitioning facility is better than the
+ one offered by dpkg while transitioning a file from a non-conffile to
+ conffile status.
+
+Package: zlib1g
+Architecture: amd64
+Version: 1:1.3.dfsg+really1.3.1-1+b1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: zlib (1:1.3.dfsg+really1.3.1-1)
+Maintainer: Mark Brown <broonie@debian.org>
+Installed-Size: 173
+Provides: libz1
+Depends: libc6 (>= 2.14)
+Conflicts: zlib1 (<= 1:1.0.4-7)
+Breaks: libxml2 (<< 2.7.6.dfsg-2), texlive-binaries (<< 2023.20230311.66589-8)
+Filename: pool/main/zlib1g_1%3a1.3.dfsg+really1.3.1-1+b1_amd64.deb
+Size: 88892
+MD5sum: 32f24a3a36446828f2645417b52e718a
+SHA1: 6521c4fb859cda27142c655d2aa30c9d31e40ff7
+SHA256: 015be740d6236ad114582dea500c1d907f29e16d6db00566ca32fb68d71ac90d
+SHA512: 99707ae371d970a774a7e0fffcceb48ad7ae611ff8513488f8fab809a4eb69a3d9df734d1a211f7b6e9104ada25a75f9a86fcf137000001006ce64bf0d38057d
+Homepage: http://zlib.net/
+Description: compression library - runtime
+ zlib is a library implementing the deflate compression method found
+ in gzip and PKZIP.  This package includes the shared library.
+

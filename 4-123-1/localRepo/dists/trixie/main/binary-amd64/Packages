@@ -1,0 +1,511 @@
+Package: gcc-14-base
+Architecture: amd64
+Version: 14.2.0-19
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gcc-14
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 112
+Breaks: gnat (<< 7)
+Filename: pool/main/gcc-14-base_14.2.0-19_amd64.deb
+Size: 49432
+MD5sum: 8c82dcf89447f04e600379a1a1871f3b
+SHA1: 20e45f847eb9c2433ff936af7d3e425abb6c6390
+SHA256: 5b6825de4263824b78c4c51f6476414f3b4e89c2ab63e81dc8b9b5501e867cf6
+SHA512: 372defee254080b998da134bfe02ca1b8122ac28247776f7d2f3c36f1c18b2739232b6363c74d17217558e5c4326887ac2270fd642240a14eb391fd67ec532fe
+Homepage: http://gcc.gnu.org/
+Description: GCC, the GNU Compiler Collection (base package)
+ This package contains files common to all languages and libraries
+ contained in the GNU Compiler Collection (GCC).
+
+Package: libblas3
+Architecture: amd64
+Version: 3.12.1-6
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: lapack
+Maintainer: Debian Science Team <debian-science-maintainers@lists.alioth.debian.org>
+Installed-Size: 521
+Provides: libblas.so.3
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.0)
+Filename: pool/main/libblas3_3.12.1-6_amd64.deb
+Size: 159604
+MD5sum: 009269addf607682ff0a0def1acfbafe
+SHA1: a5895e0869814298c2b516a15b3d101dcb147b87
+SHA256: 4af245ecafc30bfa1de9d20af02fec96654ead2f06b1dac40cb03fc9eb0bfbe6
+SHA512: 5cca790c12fc10d0158997bf31740d270f26ec186d2ffb611c3c9d41b160d3b7f9ef4ac5891033ad3bc40f480bb8109214920a96a029c82e09a2ea528f63a53d
+Homepage: https://www.netlib.org/lapack/
+Description: Basic Linear Algebra Reference implementations, shared library
+ BLAS (Basic Linear Algebra Subroutines) is a set of efficient
+ routines for most of the basic vector and matrix operations.
+ They are widely used as the basis for other high quality linear
+ algebra software, for example lapack and linpack.  This
+ implementation is the Fortran 77 reference implementation found
+ at netlib.
+ .
+ This package contains a shared version of the library.
+
+Package: libc6
+Architecture: amd64
+Version: 2.41-12
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: glibc
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Installed-Size: 13232
+Depends: libgcc-s1
+Recommends: libidn2-0 (>= 2.0.5~)
+Suggests: glibc-doc, debconf | debconf-2.0, libc-l10n, locales, libnss-nis, libnss-nisplus
+Breaks: base-files (<< 13.3~), chrony (<< 4.2-3~), dhcpcd (<< 1:10.1.0-7~), fakechroot (<< 2.19-3.5), firefox (<< 91~), firefox-esr (<< 91~), gnumach-image-1.8-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-486-dbg (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486-dbg (<< 2:1.8+git20210923~), hurd (<< 1:0.9.git20220301-2), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.41), locales-all (<< 2.41), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.41), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-iptables (<< 1.0.0-2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), tinydns (<< 1:1.05-14), uwsgi-plugin-pypy3 (<< 0.0.2+b1), valgrind (<< 1:3.19.0-1~)
+Replaces: libc6-amd64
+Filename: pool/main/libc6_2.41-12_amd64.deb
+Size: 2845840
+MD5sum: 2d994a5bcdf85edfae48262e971f26e9
+SHA1: 1fbb6ff47def330c57469ca5778b4809d0421684
+SHA256: 6cff801097cd0eb2126b60e533f37afdc78456efacdf2bfae62877f00c795d0b
+SHA512: 7b3be0e882780d8223092aa9ffbb5cad1a99c9af4c3c93e52ac87fc87f48efb5aff9381674397b43dbcfe6a3107715dcfe8f28432d5bccc658634aa65a91002a
+Homepage: https://www.gnu.org/software/libc/libc.html
+Description: GNU C Library: Shared libraries
+ Contains the standard libraries that are used by nearly all programs on
+ the system. This package includes shared versions of the standard C library
+ and the standard math library, as well as many others.
+
+Package: libcap2
+Architecture: amd64
+Version: 1:2.75-10+b1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libcap2 (1:2.75-10)
+Maintainer: Christian Kastner <ckk@debian.org>
+Installed-Size: 92
+Depends: libc6 (>= 2.38)
+Filename: pool/main/libcap2_1%3a2.75-10+b1_amd64.deb
+Size: 28752
+MD5sum: c3758f8fe5a736aa98b52ce43926d237
+SHA1: 31126f2dd219a49e107fc459e728eaef7cffcccb
+SHA256: 8f0d75f79b6e6a8da7d3755d5cbee2ff30892de411e37ac03e6dee99b8207ce2
+SHA512: 0f2ef4c4633ff505d2e30e24c3d3bbc435a5794e46b9d964d93e391be0659292d4503bf5d09c46c6dea155c4101571b6a2b22d89b81b36da84181995be1585b0
+Homepage: https://sites.google.com/site/fullycapable/
+Description: POSIX 1003.1e capabilities (library)
+ Libcap implements the user-space interfaces to the POSIX 1003.1e capabilities
+ available in Linux kernels. These capabilities are a partitioning of the all
+ powerful root privilege into a set of distinct privileges.
+ .
+ This package contains the shared library.
+
+Package: libdbus-1-3
+Architecture: amd64
+Version: 1.16.2-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: dbus
+Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
+Installed-Size: 445
+Depends: libc6 (>= 2.38), libsystemd0
+Recommends: dbus
+Filename: pool/main/libdbus-1-3_1.16.2-2_amd64.deb
+Size: 177904
+MD5sum: 686cab55ea673c13d19531883c4860eb
+SHA1: f3ec83ea1cd58fb9396676003591fa59708de382
+SHA256: bbcb711daff7e104b5f80f9b05475b6142674bfe65518a36a56e96a91068a3f5
+SHA512: 0b2874c57c3223d9e9c4899d322a821a0b81485c71fa7abe929c4a9a10bf72db1770a74387136e2161efff907e6b4e9789b68c25da23f7d9576ab784c536de45
+Homepage: https://dbus.freedesktop.org/
+Description: simple interprocess messaging system (library)
+ D-Bus is a message bus, used for sending messages between applications.
+ Conceptually, it fits somewhere in between raw sockets and CORBA in
+ terms of complexity.
+ .
+ D-Bus supports broadcast messages, asynchronous messages (thus
+ decreasing latency), authentication, and more. It is designed to be
+ low-overhead; messages are sent using a binary protocol, not using
+ XML. D-Bus also supports a method call mapping for its messages, but
+ it is not required; this makes using the system quite simple.
+ .
+ It comes with several bindings, including GLib, Python, Qt and Java.
+ .
+ The message bus daemon can be found in the dbus-daemon package.
+
+Package: libgcc-s1
+Architecture: amd64
+Version: 14.2.0-19
+Multi-Arch: same
+Priority: optional
+Protected: yes
+Important: yes
+Section: libs
+Source: gcc-14
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 197
+Provides: libgcc1 (= 1:14.2.0-19)
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.35)
+Replaces: libgcc1 (<< 1:10)
+Filename: pool/main/libgcc-s1_14.2.0-19_amd64.deb
+Size: 72772
+MD5sum: 6064bfcea6a7553d15ef00ca9d3e8df3
+SHA1: bdc0b54ff7f971ecd56ae54aea604d2ab0e47aaf
+SHA256: 3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150
+SHA512: a772ead03f938d76c09b3efba8c77652262be015cf44a8cb881183769c5ab19138afb95125d4b9563ec682d15163df1d3d9317563cd7ac3633178f5ae81185e9
+Homepage: http://gcc.gnu.org/
+Description: GCC support library
+ Shared version of the support library, a library of internal subroutines
+ that GCC uses to overcome shortcomings of particular machines, or
+ special needs for some languages.
+
+Package: liblinear4
+Architecture: amd64
+Version: 2.3.0+dfsg-5+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: liblinear (2.3.0+dfsg-5)
+Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
+Installed-Size: 108
+Depends: libblas3 | libblas.so.3, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 5)
+Suggests: liblinear-tools (= 2.3.0+dfsg-5+b2), liblinear-dev (= 2.3.0+dfsg-5+b2)
+Filename: pool/main/liblinear4_2.3.0+dfsg-5+b2_amd64.deb
+Size: 41684
+MD5sum: 0b4875a426601c66c23742e278b389d6
+SHA1: b79885eed05e6a66d7a73d93882876083e0ff5aa
+SHA256: 10a58649cab30f1671ea605372db284d1e0d67929c45568f2a6a8d52b805b643
+SHA512: d5294b2199a16ae9d29d680054c46a626ffba4c6a2d0cc648b9ad6ffb7bbe7bed46a7c4c0eaa01183858834be0f0749e8b1042bce159dfe8693bce1dcf65779a
+Homepage: https://www.csie.ntu.edu.tw/~cjlin/liblinear/
+Description: Library for Large Linear Classification
+ LIBLINEAR is a library for learning linear classifiers for large scale
+ applications. It supports Support Vector Machines (SVM) with L2 and L1
+ loss, logistic regression, multi class classification and also Linear
+ Programming Machines (L1-regularized SVMs). Its computational complexity
+ scales linearly with the number of training examples making it one of
+ the fastest SVM solvers around. It also provides Python bindings.
+ .
+ This package contains the shared libraries.
+
+Package: liblua5.4-0
+Architecture: amd64
+Version: 5.4.7-1+b2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: lua5.4 (5.4.7-1)
+Maintainer: Debian Lua Team <pkg-lua-devel@lists.alioth.debian.org>
+Installed-Size: 580
+Depends: libc6 (>= 2.38), libstdc++6 (>= 4.1.1)
+Filename: pool/main/liblua5.4-0_5.4.7-1+b2_amd64.deb
+Size: 146640
+MD5sum: 5145bffab8ebd2e9de40fbbc13248e0e
+SHA1: 80198d2403154f364c7023b97ff7ae4f89ac823f
+SHA256: 3456e23667f21a5bea4f2182ec878621bf4c47fbc9819fdaad8835d6d1ee6247
+SHA512: 5264903adaa3ccde4b37f90474406110373128d779346829c2649121d0e33ba5b3ed14d99fe3da36f11ffdc5c6e6ee16cb76855c4030ea3153d913e87061ae02
+Homepage: http://www.lua.org
+Description: Shared library for the Lua interpreter version 5.4
+ Lua is a powerful, light-weight programming language designed for extending
+ applications.  The language engine is accessible as a library, having a C
+ API which allows the application to exchange data with Lua programs and also
+ to extend Lua with C functions.  Lua is also used as a general-purpose,
+ stand-alone language through the simple command line interpreter provided.
+ .
+ This package contains runtime libraries.  You shouldn't need to install it
+ explicitly.
+
+Package: libpcap0.8t64
+Architecture: amd64
+Version: 1.10.5-2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libpcap
+Maintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>
+Installed-Size: 390
+Provides: libpcap0.8 (= 1.10.5-2)
+Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10)
+Breaks: libpcap0.8 (<< 1.10.5-2)
+Replaces: libpcap0.8, libpcap0.8-dev (<< 1.10.4-3)
+Filename: pool/main/libpcap0.8t64_1.10.5-2_amd64.deb
+Size: 168608
+MD5sum: be1a228c5222c9352f4decaf726b5ac8
+SHA1: ed8292cf5eac639b41964374e2554e85d087b88d
+SHA256: 6a756d536a5b0cd3ef92f19ff9f22ed80c66baadbc0fe55d599f4aa0c27d3f86
+SHA512: 3c0f3c8c2353391d6751698e809844dbd137f21c70f38039f2516f3d7bb672d8b9980ca281a7c4108007d8cca7085526c784efdd994bf721d673198ec7131228
+Homepage: https://www.tcpdump.org/
+Description: system interface for user-level packet capture
+ libpcap (Packet CAPture) provides a portable framework for low-level
+ network monitoring.  Applications include network statistics collection,
+ security monitoring, network debugging, etc.
+ .
+ Since almost every system vendor provides a different interface for
+ packet capture, and since there are several tools that require this
+ functionality, the libpcap authors created this system-independent API
+ to ease in porting and to alleviate the need for several
+ system-dependent packet capture modules in each application.
+
+Package: libpcre2-8-0
+Architecture: amd64
+Version: 10.46-1~deb13u1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: pcre2
+Maintainer: Matthew Vernon <matthew@debian.org>
+Installed-Size: 774
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libpcre2-8-0_10.46-1~deb13u1_amd64.deb
+Size: 298536
+MD5sum: 9e63b5d51cbde99cee8aa2f33a5cba88
+SHA1: 1594986c3db12e53c6d738df0926766b852e8e9d
+SHA256: 6aa452af6a07e34498bf8e734e8789c9dd602fb34f12572e62dc1bba4889a60e
+SHA512: 04287ae81eb915dcf15dc2fa7fc97d4c6fb4a99603969ae09619d9458eaa2a0fbfc4daccd6f8c58d6bb0be23f1e59f8d9c54de89d2108f547a1ffcb9caf5626f
+Homepage: https://github.com/PCRE2Project/pcre2
+Description: New Perl Compatible Regular Expression Library- 8 bit runtime files
+ This is PCRE2, the new implementation of PCRE, a library of functions
+ to support regular expressions whose syntax and semantics are as
+ close as possible to those of the Perl 5 language. New projects
+ should use this library in preference to the older library,
+ confusingly called pcre3 in Debian.
+ .
+ This package contains the 8 bit runtime library, which operates on
+ ASCII and UTF-8 input.
+
+Package: libssh2-1t64
+Architecture: amd64
+Version: 1.11.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libssh2
+Maintainer: Nicolas Mora <babelouest@debian.org>
+Installed-Size: 437
+Provides: libssh2-1 (= 1.11.1-1)
+Depends: libc6 (>= 2.25), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.1.4)
+Breaks: libssh2-1 (<< 1.11.1-1)
+Replaces: libssh2-1
+Filename: pool/main/libssh2-1t64_1.11.1-1_amd64.deb
+Size: 244608
+MD5sum: d4b36da8909e226c1829bf9c07aca38c
+SHA1: 976319bbd1e9b067c8abe5d8724606b8fb5738cb
+SHA256: 7cd32dd28148c672f156d1d4ae56d6129bf776980bc6abb4f27c5714c190b958
+SHA512: f1d93dd30b6f34a77a5a7e101f88db683727cddc0bb0f2c03163fe32fb0ea7402292639cea1442d4c75be1bcda05b7cb18ff086f0069c80ad9b50c36b6206b59
+Homepage: https://libssh2.org/
+Description: SSH2 client-side library
+ libssh2 is a client-side C library implementing the SSH2 protocol.
+ It supports regular terminal, SCP and SFTP (v1-v5) sessions;
+ port forwarding, X11 forwarding; password, key-based and
+ keyboard-interactive authentication.
+ .
+ This package contains the runtime library.
+
+Package: libssl3t64
+Architecture: amd64
+Version: 3.5.1-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openssl
+Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Installed-Size: 8081
+Provides: libssl3 (= 3.5.1-1)
+Depends: libc6 (>= 2.38), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4), openssl-provider-legacy
+Breaks: libssl3 (<< 3.5.1-1), openssh-client (<< 1:9.4p1), openssh-server (<< 1:9.4p1), python3-m2crypto (<< 0.38.0-4)
+Replaces: libssl3
+Filename: pool/main/libssl3t64_3.5.1-1_amd64.deb
+Size: 2436580
+MD5sum: 96a67b2d446476b5f889c4d1ccd6794a
+SHA1: e0cb06ffbd11aa46c2391959cb5a238de6d121a9
+SHA256: 55deab9b51f8b0f419c2e1cdc3ec0de9a3625ed88ff6759106c99dadbd84e1ce
+SHA512: 547d3fbeb3abd6c98d472365515e20a92895f45e92b884e2fa3b8426f585e7979489c298008b1cf38f7a4a29978dca4769644bb356847812789b041bbbec6cc3
+Homepage: https://openssl-library.org
+Description: Secure Sockets Layer toolkit - shared libraries
+ This package is part of the OpenSSL project's implementation of the SSL
+ and TLS cryptographic protocols for secure communication over the
+ Internet.
+ .
+ It provides the libssl and libcrypto shared libraries.
+
+Package: libstdc++6
+Architecture: amd64
+Version: 14.2.0-19
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: gcc-14
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Installed-Size: 3019
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
+Conflicts: scim (<< 1.4.2-1)
+Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
+Replaces: libstdc++6-14-dbg (<< 4.9.0-3)
+Filename: pool/main/libstdc++6_14.2.0-19_amd64.deb
+Size: 713628
+MD5sum: 8954f7d89eb15031f88e9f3047be059e
+SHA1: 88eff3277c2e74be3878264096b958aab6ed33dd
+SHA256: ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0
+SHA512: 604bf6e4c810b083402b609a464fd86dcd55c5d0c7dedf00ae4543470eeb423f03589b6dc1c3f0dad28b9b7f4fa1aa9f24be265d56a9df2517d230183c50ec17
+Homepage: http://gcc.gnu.org/
+Description: GNU Standard C++ Library v3
+ This package contains an additional runtime library for C++ programs
+ built with the GNU compiler.
+ .
+ libstdc++-v3 is a complete rewrite from the previous libstdc++-v2, which
+ was included up to g++-2.95. The first version of libstdc++-v3 appeared
+ in g++-3.0.
+
+Package: libsystemd0
+Architecture: amd64
+Version: 257.8-1~deb13u2
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: systemd
+Maintainer: Debian systemd Maintainers <pkg-systemd-maintainers@lists.alioth.debian.org>
+Installed-Size: 1222
+Depends: libc6 (>= 2.39), libcap2 (>= 1:2.10)
+Recommends: libzstd1
+Suggests: libgcrypt20, liblz4-1, liblzma5
+Filename: pool/main/libsystemd0_257.8-1~deb13u2_amd64.deb
+Size: 453736
+MD5sum: daeaa457fed91824231ab0a3d091be48
+SHA1: ee32845ad6225daf2ff46ff9a81694e39aeda7a7
+SHA256: 9ba2e8a264858399f2b8b51440202eb081b23772a056457a1e357f95c1a0943c
+SHA512: b61d75de8943030f85420ece2e4e1dade1715df60811bdca414eae14dae2b120d5d13cf5c059330c665d459a039acdf2686ca27759c171545304a4e512bc8926
+Homepage: https://systemd.io
+Description: systemd utility library
+ This library provides APIs to interface with various system components such as
+ the system journal, the system service manager, D-Bus and more.
+
+Package: libzstd1
+Architecture: amd64
+Version: 1.5.7+dfsg-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libzstd
+Maintainer: RPM packaging team <team+pkg-rpm@tracker.debian.org>
+Installed-Size: 847
+Depends: libc6 (>= 2.34)
+Filename: pool/main/libzstd1_1.5.7+dfsg-1_amd64.deb
+Size: 303836
+MD5sum: c004a22e17fc379e9bc602764f20cc8a
+SHA1: 96dbb7ea8dced3367f661f31964693f4919c0f9a
+SHA256: 2f6a2aeacfc925eba8b00ac9139bc4bfccf8cacb09eb93de067074b26948eef9
+SHA512: 1f211445c1aa3a8e9dad19369bfcc3959a50720e386f53b49104a8fe9ff3aaa3a7ee44cce84f426178819f009e368ff0dff44fd79ef7f645a88449c8400a0d88
+Homepage: https://github.com/facebook/zstd
+Description: fast lossless compression algorithm
+ Zstd, short for Zstandard, is a fast lossless compression algorithm, targeting
+ real-time compression scenarios at zlib-level compression ratio.
+ .
+ This package contains the shared library.
+
+Package: nmap-common
+Architecture: all
+Version: 7.95+dfsg-3
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Source: nmap
+Maintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>
+Installed-Size: 22237
+Recommends: nmap
+Filename: pool/main/nmap-common_7.95+dfsg-3_all.deb
+Size: 4391504
+MD5sum: 7c178bf22a3c72aac7687089b2bb598d
+SHA1: dad7b02521c2c3a32ea9aa79bbea9aa565ba2681
+SHA256: a24ae027e9f819fa11bf04224d09da0a3a5686ba8af347432a19657e89af42b4
+SHA512: ac6c92c13eceb3bf7983bef4d21576eaba7aad8e8e7c227d8b27b647a6e1505951d62dbec3ca033ba003e040b843c4e00244ffad789317040f50aedd63289cbc
+Homepage: https://nmap.org/
+Description: Architecture independent files for nmap
+ Nmap is a utility for network exploration or security auditing. It
+ supports ping scanning (determine which hosts are up), many port
+ scanning techniques, version detection (determine service protocols
+ and application versions listening behind ports), and TCP/IP
+ fingerprinting (remote host OS or device identification). Nmap also
+ offers flexible target and port specification, decoy/stealth scanning,
+ sunRPC scanning, and more. Most Unix and Windows platforms are
+ supported in both GUI and commandline modes. Several popular handheld
+ devices are also supported, including the Sharp Zaurus and the iPAQ.
+ .
+ This package contains the nmap files shared by all architectures.
+
+Package: nmap
+Architecture: amd64
+Version: 7.95+dfsg-3
+Priority: optional
+Section: net
+Maintainer: Debian Security Tools <team+pkg-security@tracker.debian.org>
+Installed-Size: 4536
+Depends: nmap-common (= 7.95+dfsg-3), libc6 (>= 2.38), libgcc-s1 (>= 3.0), liblinear4 (>= 2.01+dfsg), liblua5.4-0 (>= 5.4.6), libpcap0.8t64 (>= 1.5.1), libpcre2-8-0 (>= 10.32), libssh2-1t64 (>= 1.11.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
+Suggests: ncat, ndiff, zenmap
+Filename: pool/main/nmap_7.95+dfsg-3_amd64.deb
+Size: 1930860
+MD5sum: f8c8d69796dd8ebbb47b1ad38fa842d0
+SHA1: 7c84f19d280f463ada451279e3bcca517857ab47
+SHA256: 517b1c7558b7c1e7bc095fc7ed73432a26bff46e527a8fde9fea9289c9c1ee98
+SHA512: e7225668f56c615ab3ebd5be731522ba56dae8105d00ac5131f037155b151530a6be3872e7fa1aae357bc168a25c54f2b1659303a11fa7e99dc11f940aaf71e7
+Homepage: https://nmap.org/
+Description: The Network Mapper
+ Nmap is a utility for network exploration or security auditing. It
+ supports ping scanning (determine which hosts are up), many port
+ scanning techniques, version detection (determine service protocols
+ and application versions listening behind ports), and TCP/IP
+ fingerprinting (remote host OS or device identification). Nmap also
+ offers flexible target and port specification, decoy/stealth scanning,
+ sunRPC scanning, and more. Most Unix and Windows platforms are
+ supported in both GUI and commandline modes. Several popular handheld
+ devices are also supported, including the Sharp Zaurus and the iPAQ.
+
+Package: openssl-provider-legacy
+Architecture: amd64
+Version: 3.5.1-1
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Source: openssl
+Maintainer: Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>
+Installed-Size: 414
+Depends: libc6 (>= 2.14), libssl3t64 (>= 3.0.3)
+Breaks: libssl3 (<< 3.3.1-5), libssl3t64 (<< 3.3.1-5)
+Replaces: libssl3 (<< 3.3.1-5), libssl3t64 (<< 3.3.1-5)
+Filename: pool/main/openssl-provider-legacy_3.5.1-1_amd64.deb
+Size: 307288
+MD5sum: 266edd9a9bd159d7dc7e6f28f1812a96
+SHA1: 564c0abbea1fea6422ae38d4125e764305b9a33c
+SHA256: c7c96877213071f6eb1f9978f37ca2ba291abd1a6d4268dd3b90faa7fab750ae
+SHA512: b35d6cb6430cf759463d64a1ae1959884581118a28ec9b645ef038024093123f5aea09a25fef58f7e9291e3277180df3c3f0e78da0e8cc06777eafdce7337eef
+Homepage: https://openssl-library.org
+Description: Secure Sockets Layer toolkit - cryptographic utility
+ This package is part of the OpenSSL project's implementation of the SSL
+ and TLS cryptographic protocols for secure communication over the
+ Internet.
+ .
+ This package contains the legacy provider. The OpenSSL legacy provider
+ supplies OpenSSL implementations of algorithms that have been deemed legacy.
+ Such algorithms have commonly fallen out of use, have been deemed insecure by
+ the cryptography community, or something similar.
+ For details see OSSL_PROVIDER-legacy man page.
+
+Package: zlib1g
+Architecture: amd64
+Version: 1:1.3.dfsg+really1.3.1-1+b1
+Multi-Arch: same
+Priority: required
+Section: libs
+Source: zlib (1:1.3.dfsg+really1.3.1-1)
+Maintainer: Mark Brown <broonie@debian.org>
+Installed-Size: 173
+Provides: libz1
+Depends: libc6 (>= 2.14)
+Conflicts: zlib1 (<= 1:1.0.4-7)
+Breaks: libxml2 (<< 2.7.6.dfsg-2), texlive-binaries (<< 2023.20230311.66589-8)
+Filename: pool/main/zlib1g_1%3a1.3.dfsg+really1.3.1-1+b1_amd64.deb
+Size: 88892
+MD5sum: 32f24a3a36446828f2645417b52e718a
+SHA1: 6521c4fb859cda27142c655d2aa30c9d31e40ff7
+SHA256: 015be740d6236ad114582dea500c1d907f29e16d6db00566ca32fb68d71ac90d
+SHA512: 99707ae371d970a774a7e0fffcceb48ad7ae611ff8513488f8fab809a4eb69a3d9df734d1a211f7b6e9104ada25a75f9a86fcf137000001006ce64bf0d38057d
+Homepage: http://zlib.net/
+Description: compression library - runtime
+ zlib is a library implementing the deflate compression method found
+ in gzip and PKZIP.  This package includes the shared library.
+

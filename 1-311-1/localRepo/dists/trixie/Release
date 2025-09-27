@@ -1,0 +1,7 @@
+Origin: Local Lab
+Label: Offline Training Repo
+Suite: stable
+Codename: trixie
+Architectures: amd64
+Components: main
+Description: ClamAV and all dependencies for offline install
